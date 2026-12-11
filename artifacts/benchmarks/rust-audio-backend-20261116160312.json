@@ -1,0 +1,327 @@
+{
+  "capturedAt": "2026-11-16T16:03:12.721Z",
+  "runtime": {
+    "node": "v24.18.0",
+    "windows": "10.0.26200",
+    "logicalCPUs": 12,
+    "rust": "ytdlm 2.0.0",
+    "playwright": "0.1.24"
+  },
+  "video": {
+    "id": "aqz-KE-bpKQ",
+    "title": "Big Buck Bunny 60fps 4K - Official Blender Foundation Short Film"
+  },
+  "conditions": {
+    "r2": false,
+    "freshDbAndDownloadsPerTier": true,
+    "fallbackProviders": "disabled",
+    "oneRustUpstreamPerTier": true
+  },
+  "results": [
+    {
+      "level": 5,
+      "startupMs": 1486,
+      "source": {
+        "videoId": "aqz-KE-bpKQ",
+        "trackId": "bench-rust-bunny"
+      },
+      "r2Enabled": false,
+      "isolatedCacheInitiallyEmpty": true,
+      "http": {
+        "total": 4,
+        "firstByteSuccess": 4,
+        "responseEnded": 4,
+        "fullAudioReceived": 4,
+        "failed": 0,
+        "successPct": 100,
+        "resolve": {
+          "count": 4,
+          "avg": 14.31,
+          "p50": 13.82,
+          "p95": 15.25,
+          "p99": 15.25,
+          "min": 13.6,
+          "max": 15.25
+        },
+        "streamHeaderFromPlay": {
+          "count": 4,
+          "avg": 488.76,
+          "p50": 488.26,
+          "p95": 490.16,
+          "p99": 490.16,
+          "min": 488.17,
+          "max": 490.16
+        },
+        "firstAudioByteFromPlay": {
+          "count": 4,
+          "avg": 488.91,
+          "p50": 488.38,
+          "p95": 490.47,
+          "p99": 490.47,
+          "min": 488.24,
+          "max": 490.47
+        },
+        "responseEndMs": {
+          "count": 4,
+          "avg": 2918.47,
+          "p50": 2917.94,
+          "p95": 2920.07,
+          "p99": 2920.07,
+          "min": 2917.89,
+          "max": 2920.07
+        },
+        "fullAudioMs": {
+          "count": 4,
+          "avg": 2918.47,
+          "p50": 2917.94,
+          "p95": 2920.07,
+          "p99": 2920.07,
+          "min": 2917.89,
+          "max": 2920.07
+        },
+        "statusCounts": {
+          "200": 8
+        },
+        "clientBytes": 40804200,
+        "samples": [
+          {
+            "index": 0,
+            "resolveStatus": 200,
+            "resolveMs": 15.25,
+            "streamStatus": 200,
+            "streamHeaderMs": 490.16,
+            "firstMs": 490.47,
+            "type": "audio/mp4",
+            "bytes": 10201050,
+            "streamComplete": true,
+            "streamMs": 2920.07,
+            "error": null
+          },
+          {
+            "index": 1,
+            "resolveStatus": 200,
+            "resolveMs": 13.6,
+            "streamStatus": 200,
+            "streamHeaderMs": 488.17,
+            "firstMs": 488.24,
+            "type": "audio/mp4",
+            "bytes": 10201050,
+            "streamComplete": true,
+            "streamMs": 2917.89,
+            "error": null
+          },
+          {
+            "index": 2,
+            "resolveStatus": 200,
+            "resolveMs": 13.82,
+            "streamStatus": 200,
+            "streamHeaderMs": 488.26,
+            "firstMs": 488.38,
+            "type": "audio/mp4",
+            "bytes": 10201050,
+            "streamComplete": true,
+            "streamMs": 2917.94,
+            "error": null
+          },
+          {
+            "index": 3,
+            "resolveStatus": 200,
+            "resolveMs": 14.56,
+            "streamStatus": 200,
+            "streamHeaderMs": 488.46,
+            "firstMs": 488.55,
+            "type": "audio/mp4",
+            "bytes": 10201050,
+            "streamComplete": true,
+            "streamMs": 2917.96,
+            "error": null
+          }
+        ]
+      },
+      "playwright": {
+        "ok": true,
+        "events": {
+          "loadedmetadataMs": 10.399999998509884,
+          "loadeddataMs": 49.600000001490116,
+          "canplayMs": 49.69999999925494,
+          "playingMs": 49.69999999925494,
+          "firstPositiveTimeupdateMs": 284.3999999985099
+        },
+        "clickWallClockMs": 1794844998333,
+        "resolveStatus": 200,
+        "resolveMs": 2.800000000745058,
+        "timeout": false,
+        "mediaErrorCode": null,
+        "readyState": 4,
+        "audioSrc": "http://127.0.0.1:52629/api/stream/bench-rust-bunny",
+        "buffered": [
+          [
+            0,
+            2.481
+          ]
+        ],
+        "currentTime": 1.691368,
+        "clickAfterLoadStartMs": 556,
+        "playingFromLoadStartMs": 605.7,
+        "firstTimeupdateFromLoadStartMs": 840.4
+      },
+      "rust": {
+        "requestStarted": true,
+        "firstWebmCluster": true,
+        "firstPlayableChunk": true,
+        "completed": true,
+        "failure": false,
+        "clusterBytes": 65713,
+        "logExcerpt": [
+          "[AudioDownloader] bench-rust-bunny rust-stream +1ms Rust serve request started",
+          "[AudioDownloader] bench-rust-bunny rust-stream +477ms first WebM Cluster after 65713 bytes",
+          "[AudioDownloader] bench-rust-bunny rust-stream +478ms first playable chunk received",
+          "[AudioDownloader] bench-rust-bunny rust-stream +2907ms stream completed (.webm)",
+          "[AudioDownloader] bench-rust-bunny Rust serve akışı tamamlandı (.webm)"
+        ]
+      },
+      "download": {
+        "status": "completed",
+        "bytes": 10201050,
+        "partialBytes": 0,
+        "extension": ".webm",
+        "fullDownloadMs": 3417,
+        "state": {
+          "status": "completed",
+          "progress": 100,
+          "is_downloaded": true,
+          "file_url": "/api/stream/bench-rust-bunny"
+        }
+      },
+      "resources": {
+        "scope": "backend Node server and direct Rust child only",
+        "sampleIntervalMs": 200,
+        "processNames": [
+          "ytdlm",
+          "node"
+        ],
+        "phases": [
+          {
+            "name": "idle-baseline",
+            "metrics": {
+              "durationMs": 1212,
+              "samples": 5,
+              "backendCpuMs": 15.63,
+              "avgCpuOneCorePct": 1.29,
+              "avgCpuMachinePct": 0.11,
+              "peakCpuOneCorePct": 7.3,
+              "peakCpuMachinePct": 0.61,
+              "avgWorkingSetMB": 122.73,
+              "peakWorkingSetMB": 123.57,
+              "avgPrivateMB": 119.56,
+              "peakPrivateMB": 120.78,
+              "peakThreads": 39,
+              "peakHandles": 666,
+              "perProcess": [
+                {
+                  "pid": 18160,
+                  "name": "ytdlm",
+                  "cpuMs": 0,
+                  "peakWorkingSetMB": 50.23,
+                  "peakPrivateMB": 35.79,
+                  "peakThreads": 22,
+                  "peakHandles": 375
+                },
+                {
+                  "pid": 3528,
+                  "name": "node",
+                  "cpuMs": 15.63,
+                  "peakWorkingSetMB": 73.34,
+                  "peakPrivateMB": 84.99,
+                  "peakThreads": 17,
+                  "peakHandles": 291
+                }
+              ]
+            }
+          },
+          {
+            "name": "resolve-to-first-audio-byte-wave",
+            "metrics": {
+              "durationMs": 3410,
+              "samples": 12,
+              "backendCpuMs": 515.63,
+              "avgCpuOneCorePct": 15.12,
+              "avgCpuMachinePct": 1.26,
+              "peakCpuOneCorePct": 35.84,
+              "peakCpuMachinePct": 2.99,
+              "avgWorkingSetMB": 133.6,
+              "peakWorkingSetMB": 142.58,
+              "avgPrivateMB": 128.04,
+              "peakPrivateMB": 136.09,
+              "peakThreads": 43,
+              "peakHandles": 682,
+              "perProcess": [
+                {
+                  "pid": 18160,
+                  "name": "ytdlm",
+                  "cpuMs": 156.25,
+                  "peakWorkingSetMB": 52.84,
+                  "peakPrivateMB": 37.69,
+                  "peakThreads": 26,
+                  "peakHandles": 390
+                },
+                {
+                  "pid": 3528,
+                  "name": "node",
+                  "cpuMs": 359.38,
+                  "peakWorkingSetMB": 90.13,
+                  "peakPrivateMB": 98.72,
+                  "peakThreads": 17,
+                  "peakHandles": 292
+                }
+              ]
+            }
+          },
+          {
+            "name": "background-download-tail",
+            "metrics": {
+              "durationMs": 7,
+              "samples": 2,
+              "backendCpuMs": 0,
+              "avgCpuOneCorePct": 0,
+              "avgCpuMachinePct": 0,
+              "peakCpuOneCorePct": 0,
+              "peakCpuMachinePct": 0,
+              "avgWorkingSetMB": 134.84,
+              "peakWorkingSetMB": 134.84,
+              "avgPrivateMB": 128.81,
+              "peakPrivateMB": 128.81,
+              "peakThreads": 43,
+              "peakHandles": 678,
+              "perProcess": [
+                {
+                  "pid": 18160,
+                  "name": "ytdlm",
+                  "cpuMs": 0,
+                  "peakWorkingSetMB": 52.84,
+                  "peakPrivateMB": 37.69,
+                  "peakThreads": 26,
+                  "peakHandles": 387
+                },
+                {
+                  "pid": 3528,
+                  "name": "node",
+                  "cpuMs": 0,
+                  "peakWorkingSetMB": 82,
+                  "peakPrivateMB": 91.12,
+                  "peakThreads": 17,
+                  "peakHandles": 291
+                }
+              ]
+            }
+          }
+        ],
+        "peakCpuOneCorePct": 35.84,
+        "peakWorkingSetMB": 142.58,
+        "peakPrivateMB": 136.09
+      }
+    }
+  ],
+  "failures": [],
+  "completedAt": "2026-11-16T16:03:22.009Z"
+}

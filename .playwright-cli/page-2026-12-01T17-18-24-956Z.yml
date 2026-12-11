@@ -1,0 +1,27 @@
+- generic [ref=f22e3]:
+  - complementary "Ana Gezinme ve Kitaplık" [ref=f22e4]:
+    - link "Wavebox ana sayfasına git" [ref=f22e6] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f22e10]: Wavebox
+    - navigation "Ana Bölümler" [ref=f22e12]:
+      - link "Ana sayfa" [ref=f22e13] [cursor=pointer]:
+        - /url: /
+      - link "Ara" [ref=f22e18] [cursor=pointer]:
+        - /url: /search
+      - link "Kitaplık" [ref=f22e23] [cursor=pointer]:
+        - /url: /library
+    - generic [ref=f22e28]:
+      - generic [ref=f22e29]: Listeler
+      - button "Yeni çalma listesi oluştur" [ref=f22e30] [cursor=pointer]
+  - banner "Üst Başlık Çubuğu" [ref=f22e32]:
+    - generic [ref=f22e33]:
+      - button "Geri git" [ref=f22e34] [cursor=pointer]
+      - button "İleri git" [ref=f22e37] [cursor=pointer]
+    - search [ref=f22e40]:
+      - textbox "Müzik kataloğunda ara" [ref=f22e44]:
+        - /placeholder: Müzik ara…
+    - generic [ref=f22e45]:
+      - button "Tema ve görünüm ayarları" [disabled] [ref=f22e46] [cursor=pointer]
+      - button "Giriş yap veya kayıt ol" [ref=f22e50] [cursor=pointer]
+  - main [ref=f22e56]
+  - region "Bildirimler alt+T"

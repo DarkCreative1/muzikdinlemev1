@@ -1,0 +1,45 @@
+- generic [ref=f3e3]:
+  - complementary "Ana Gezinme ve Kitaplık" [ref=f3e4]:
+    - generic [ref=f3e5]:
+      - link "Wavebox ana sayfasına git" [ref=f3e6] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f3e10]:
+          - generic [ref=f3e11]: Wavebox
+          - generic [ref=f3e12]: Studio
+      - button "Kenar çubuğunu daralt" [ref=f3e13] [cursor=pointer]
+    - navigation "Ana Bölümler" [ref=f3e17]:
+      - link "Ana sayfa" [ref=f3e18] [cursor=pointer]:
+        - /url: /
+      - link "Ara" [ref=f3e23] [cursor=pointer]:
+        - /url: /search
+      - link "Kitaplık" [ref=f3e28] [cursor=pointer]:
+        - /url: /library
+    - navigation "Kitaplık Kısayolları" [ref=f3e32]:
+      - link "Beğenilen Şarkılar" [ref=f3e33] [cursor=pointer]:
+        - /url: /library?tab=favorites
+      - link "Son Dinlenenler" [ref=f3e37] [cursor=pointer]:
+        - /url: /library?tab=history
+      - link "İndirilenler" [ref=f3e42] [cursor=pointer]:
+        - /url: /library?tab=library
+    - generic [ref=f3e47]:
+      - generic [ref=f3e48]:
+        - generic [ref=f3e49]: Listeler
+        - button "Yeni çalma listesi oluştur" [ref=f3e50] [cursor=pointer]
+      - paragraph [ref=f3e53]: Henüz liste yok. + butonuna tıklayarak ilk listeni oluştur.
+    - button "Tema Ayarları" [ref=f3e54] [cursor=pointer]
+  - banner "Üst Başlık Çubuğu" [ref=f3e59]:
+    - generic [ref=f3e60]:
+      - button "Menüyü daralt" [ref=f3e61] [cursor=pointer]
+      - button "Geri git" [ref=f3e63] [cursor=pointer]
+      - button "İleri git" [ref=f3e66] [cursor=pointer]
+    - search [ref=f3e69]:
+      - textbox "Müzik kataloğunda ara" [ref=f3e73]:
+        - /placeholder: Şarkı, sanatçı veya albüm ara…
+        - text: COOOK PARDON Lvbel C5
+      - button "Aramayı temizle" [ref=f3e74] [cursor=pointer]
+    - generic [ref=f3e78]:
+      - button "Tema ve görünüm ayarları" [ref=f3e79] [cursor=pointer]
+      - button "Şu An Çalıyor panelini aç" [ref=f3e83] [cursor=pointer]
+      - button "Giriş yap veya kayıt ol" [ref=f3e86] [cursor=pointer]:
+        - strong [ref=f3e92]: Giriş Yap
+  - main [ref=f3e93]

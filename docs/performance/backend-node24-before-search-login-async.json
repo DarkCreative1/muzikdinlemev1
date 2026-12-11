@@ -1,0 +1,952 @@
+{
+  "benchmark": "isolated-local-backend",
+  "capturedAt": "2026-11-13T22:36:17.281Z",
+  "runtime": {
+    "node": "v24.18.0",
+    "platform": "win32",
+    "arch": "x64"
+  },
+  "isolation": {
+    "host": "127.0.0.1",
+    "dbPath": "<temporary isolated database>",
+    "downloadsDir": "<temporary synthetic cache>",
+    "externalRequests": "blocked except deterministic SoundCloud/YouTube fixture responses",
+    "actualProviderTraffic": 0
+  },
+  "fixtureData": {
+    "tracks": 150,
+    "favorites": 90,
+    "history": 120,
+    "playlists": 3,
+    "playlistTracksPerPlaylist": 60,
+    "syntheticAudioFiles": 150,
+    "bytesPerAudioFile": 32768,
+    "totalAudioBytes": 4915200
+  },
+  "registration": {
+    "samples": 1,
+    "status": 201,
+    "elapsedMs": 38.927
+  },
+  "discoveredApiRoutes": [
+    {
+      "method": "GET",
+      "path": "/api/health"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/register"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/login"
+    },
+    {
+      "method": "GET",
+      "path": "/api/auth/me"
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/logout"
+    },
+    {
+      "method": "GET",
+      "path": "/api/metrics"
+    },
+    {
+      "method": "GET",
+      "path": "/api/search"
+    },
+    {
+      "method": "GET",
+      "path": "/api/trending"
+    },
+    {
+      "method": "GET",
+      "path": "/api/spotify-link"
+    },
+    {
+      "method": "GET",
+      "path": "/api/track/:trackId"
+    },
+    {
+      "method": "POST",
+      "path": "/api/download"
+    },
+    {
+      "method": "GET",
+      "path": "/api/status/:trackId"
+    },
+    {
+      "method": "POST",
+      "path": "/api/play/:trackId"
+    },
+    {
+      "method": "GET",
+      "path": "/api/resolve/:trackId"
+    },
+    {
+      "method": "GET",
+      "path": "/api/stream/:trackId"
+    },
+    {
+      "method": "GET",
+      "path": "/api/download-file/:trackId"
+    },
+    {
+      "method": "GET",
+      "path": "/api/library"
+    },
+    {
+      "method": "GET",
+      "path": "/api/favorites"
+    },
+    {
+      "method": "POST",
+      "path": "/api/favorites/:trackId"
+    },
+    {
+      "method": "GET",
+      "path": "/api/history"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/history"
+    },
+    {
+      "method": "GET",
+      "path": "/api/lyrics"
+    },
+    {
+      "method": "GET",
+      "path": "/api/radio/:trackId"
+    },
+    {
+      "method": "GET",
+      "path": "/api/playlists"
+    },
+    {
+      "method": "POST",
+      "path": "/api/playlists"
+    },
+    {
+      "method": "GET",
+      "path": "/api/playlists/:playlistId"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/playlists/:playlistId"
+    },
+    {
+      "method": "POST",
+      "path": "/api/playlists/:playlistId/tracks/:trackId"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/playlists/:playlistId/tracks/:trackId"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dokuman"
+    }
+  ],
+  "routeResults": [
+    {
+      "route": "health",
+      "method": "GET",
+      "serial": {
+        "label": "health serial",
+        "samples": 12,
+        "successes": 12,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 12
+        },
+        "avgMs": 10.979,
+        "p50Ms": 15.086,
+        "p95Ms": 16.159,
+        "p99Ms": 16.159,
+        "minMs": 0.906,
+        "maxMs": 16.159,
+        "requestsPerSecond": 90.95,
+        "elapsedMs": 131.941,
+        "responseBytes": 648
+      },
+      "concurrency4": {
+        "label": "health concurrency=4",
+        "samples": 12,
+        "successes": 12,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 12
+        },
+        "avgMs": 2.36,
+        "p50Ms": 2.153,
+        "p95Ms": 3.475,
+        "p99Ms": 3.475,
+        "minMs": 1.789,
+        "maxMs": 3.475,
+        "requestsPerSecond": 1488.15,
+        "elapsedMs": 8.064,
+        "responseBytes": 648
+      }
+    },
+    {
+      "route": "track lookup",
+      "method": "GET",
+      "serial": {
+        "label": "track lookup serial",
+        "samples": 12,
+        "successes": 12,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 12
+        },
+        "avgMs": 13.619,
+        "p50Ms": 15.352,
+        "p95Ms": 16.134,
+        "p99Ms": 16.134,
+        "minMs": 1.05,
+        "maxMs": 16.134,
+        "requestsPerSecond": 73.35,
+        "elapsedMs": 163.596,
+        "responseBytes": 5100
+      },
+      "concurrency4": {
+        "label": "track lookup concurrency=4",
+        "samples": 12,
+        "successes": 12,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 12
+        },
+        "avgMs": 7.021,
+        "p50Ms": 2.905,
+        "p95Ms": 16.263,
+        "p99Ms": 16.263,
+        "minMs": 2.517,
+        "maxMs": 16.263,
+        "requestsPerSecond": 540.85,
+        "elapsedMs": 22.188,
+        "responseBytes": 5100
+      }
+    },
+    {
+      "route": "auth me (session lookup + local user upsert)",
+      "method": "GET",
+      "serial": {
+        "label": "auth me (session lookup + local user upsert) serial",
+        "samples": 12,
+        "successes": 12,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 12
+        },
+        "avgMs": 13.698,
+        "p50Ms": 15.442,
+        "p95Ms": 16.365,
+        "p99Ms": 16.365,
+        "minMs": 1.691,
+        "maxMs": 16.365,
+        "requestsPerSecond": 72.97,
+        "elapsedMs": 164.446,
+        "responseBytes": 1956
+      },
+      "concurrency4": {
+        "label": "auth me (session lookup + local user upsert) concurrency=4",
+        "samples": 12,
+        "successes": 12,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 12
+        },
+        "avgMs": 2.101,
+        "p50Ms": 1.951,
+        "p95Ms": 3.156,
+        "p99Ms": 3.156,
+        "minMs": 1.345,
+        "maxMs": 3.156,
+        "requestsPerSecond": 1672.24,
+        "elapsedMs": 7.176,
+        "responseBytes": 1956
+      }
+    },
+    {
+      "route": "downloaded library (150 seeded tracks)",
+      "method": "GET",
+      "serial": {
+        "label": "downloaded library (150 seeded tracks) serial",
+        "samples": 12,
+        "successes": 12,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 12
+        },
+        "avgMs": 13.123,
+        "p50Ms": 12.593,
+        "p95Ms": 38.973,
+        "p99Ms": 38.973,
+        "minMs": 3.808,
+        "maxMs": 38.973,
+        "requestsPerSecond": 76.17,
+        "elapsedMs": 157.549,
+        "responseBytes": 775356
+      },
+      "concurrency4": {
+        "label": "downloaded library (150 seeded tracks) concurrency=4",
+        "samples": 12,
+        "successes": 12,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 12
+        },
+        "avgMs": 12.89,
+        "p50Ms": 13.766,
+        "p95Ms": 16.271,
+        "p99Ms": 16.271,
+        "minMs": 3.855,
+        "maxMs": 16.271,
+        "requestsPerSecond": 275.91,
+        "elapsedMs": 43.493,
+        "responseBytes": 775356
+      }
+    },
+    {
+      "route": "favorites (90 seeded rows)",
+      "method": "GET",
+      "serial": {
+        "label": "favorites (90 seeded rows) serial",
+        "samples": 12,
+        "successes": 12,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 12
+        },
+        "avgMs": 12.61,
+        "p50Ms": 14.46,
+        "p95Ms": 16.165,
+        "p99Ms": 16.165,
+        "minMs": 2.927,
+        "maxMs": 16.165,
+        "requestsPerSecond": 79.27,
+        "elapsedMs": 151.389,
+        "responseBytes": 509208
+      },
+      "concurrency4": {
+        "label": "favorites (90 seeded rows) concurrency=4",
+        "samples": 12,
+        "successes": 12,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 12
+        },
+        "avgMs": 9.221,
+        "p50Ms": 9.73,
+        "p95Ms": 11.288,
+        "p99Ms": 11.288,
+        "minMs": 3.667,
+        "maxMs": 11.288,
+        "requestsPerSecond": 373.6,
+        "elapsedMs": 32.12,
+        "responseBytes": 509208
+      }
+    },
+    {
+      "route": "history (120 seeded rows, 100 row page)",
+      "method": "GET",
+      "serial": {
+        "label": "history (120 seeded rows, 100 row page) serial",
+        "samples": 12,
+        "successes": 12,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 12
+        },
+        "avgMs": 10.306,
+        "p50Ms": 10.177,
+        "p95Ms": 16.3,
+        "p99Ms": 16.3,
+        "minMs": 2.815,
+        "maxMs": 16.3,
+        "requestsPerSecond": 96.98,
+        "elapsedMs": 123.737,
+        "responseBytes": 581232
+      },
+      "concurrency4": {
+        "label": "history (120 seeded rows, 100 row page) concurrency=4",
+        "samples": 12,
+        "successes": 12,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 12
+        },
+        "avgMs": 14.04,
+        "p50Ms": 11.943,
+        "p95Ms": 23.391,
+        "p99Ms": 23.391,
+        "minMs": 10.552,
+        "maxMs": 23.391,
+        "requestsPerSecond": 255.51,
+        "elapsedMs": 46.964,
+        "responseBytes": 581232
+      }
+    },
+    {
+      "route": "playlist list (3 seeded lists)",
+      "method": "GET",
+      "serial": {
+        "label": "playlist list (3 seeded lists) serial",
+        "samples": 12,
+        "successes": 12,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 12
+        },
+        "avgMs": 14.003,
+        "p50Ms": 15.297,
+        "p95Ms": 16.206,
+        "p99Ms": 16.206,
+        "minMs": 0.925,
+        "maxMs": 16.206,
+        "requestsPerSecond": 71.39,
+        "elapsedMs": 168.091,
+        "responseBytes": 8532
+      },
+      "concurrency4": {
+        "label": "playlist list (3 seeded lists) concurrency=4",
+        "samples": 12,
+        "successes": 12,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 12
+        },
+        "avgMs": 2.36,
+        "p50Ms": 2.437,
+        "p95Ms": 2.901,
+        "p99Ms": 2.901,
+        "minMs": 1.252,
+        "maxMs": 2.901,
+        "requestsPerSecond": 1497.81,
+        "elapsedMs": 8.012,
+        "responseBytes": 8532
+      }
+    },
+    {
+      "route": "playlist detail (60 seeded tracks)",
+      "method": "GET",
+      "serial": {
+        "label": "playlist detail (60 seeded tracks) serial",
+        "samples": 12,
+        "successes": 12,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 12
+        },
+        "avgMs": 11.049,
+        "p50Ms": 13.156,
+        "p95Ms": 18.546,
+        "p99Ms": 18.546,
+        "minMs": 2.208,
+        "maxMs": 18.546,
+        "requestsPerSecond": 90.47,
+        "elapsedMs": 132.638,
+        "responseBytes": 311340
+      },
+      "concurrency4": {
+        "label": "playlist detail (60 seeded tracks) concurrency=4",
+        "samples": 12,
+        "successes": 12,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 12
+        },
+        "avgMs": 10.624,
+        "p50Ms": 6.931,
+        "p95Ms": 20.326,
+        "p99Ms": 20.326,
+        "minMs": 6.568,
+        "maxMs": 20.326,
+        "requestsPerSecond": 349.62,
+        "elapsedMs": 34.322,
+        "responseBytes": 311340
+      }
+    },
+    {
+      "route": "download status (synthetic cache hit)",
+      "method": "GET",
+      "serial": {
+        "label": "download status (synthetic cache hit) serial",
+        "samples": 12,
+        "successes": 12,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 12
+        },
+        "avgMs": 13.77,
+        "p50Ms": 15.238,
+        "p95Ms": 16.136,
+        "p99Ms": 16.136,
+        "minMs": 0.63,
+        "maxMs": 16.136,
+        "requestsPerSecond": 72.6,
+        "elapsedMs": 165.291,
+        "responseBytes": 1188
+      },
+      "concurrency4": {
+        "label": "download status (synthetic cache hit) concurrency=4",
+        "samples": 12,
+        "successes": 12,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 12
+        },
+        "avgMs": 6.104,
+        "p50Ms": 1.573,
+        "p95Ms": 16.146,
+        "p99Ms": 16.146,
+        "minMs": 1.097,
+        "maxMs": 16.146,
+        "requestsPerSecond": 632.89,
+        "elapsedMs": 18.961,
+        "responseBytes": 1188
+      }
+    },
+    {
+      "route": "resolve (synthetic cache hit)",
+      "method": "GET",
+      "serial": {
+        "label": "resolve (synthetic cache hit) serial",
+        "samples": 12,
+        "successes": 12,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 12
+        },
+        "avgMs": 13.953,
+        "p50Ms": 15.357,
+        "p95Ms": 15.912,
+        "p99Ms": 15.912,
+        "minMs": 1.528,
+        "maxMs": 15.912,
+        "requestsPerSecond": 71.65,
+        "elapsedMs": 167.484,
+        "responseBytes": 864
+      },
+      "concurrency4": {
+        "label": "resolve (synthetic cache hit) concurrency=4",
+        "samples": 12,
+        "successes": 12,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 12
+        },
+        "avgMs": 1.531,
+        "p50Ms": 1.569,
+        "p95Ms": 1.946,
+        "p99Ms": 1.946,
+        "minMs": 0.904,
+        "maxMs": 1.946,
+        "requestsPerSecond": 2295.46,
+        "elapsedMs": 5.228,
+        "responseBytes": 864
+      }
+    },
+    {
+      "route": "range stream (16 KiB)",
+      "method": "GET",
+      "serial": {
+        "label": "range stream (16 KiB) serial",
+        "samples": 12,
+        "successes": 12,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "206": 12
+        },
+        "avgMs": 9.969,
+        "p50Ms": 13.328,
+        "p95Ms": 16.289,
+        "p99Ms": 16.289,
+        "minMs": 0.891,
+        "maxMs": 16.289,
+        "requestsPerSecond": 100.25,
+        "elapsedMs": 119.696,
+        "responseBytes": 196608
+      },
+      "concurrency4": {
+        "label": "range stream (16 KiB) concurrency=4",
+        "samples": 12,
+        "successes": 12,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "206": 12
+        },
+        "avgMs": 7.283,
+        "p50Ms": 2.446,
+        "p95Ms": 17.724,
+        "p99Ms": 17.724,
+        "minMs": 1.89,
+        "maxMs": 17.724,
+        "requestsPerSecond": 530.54,
+        "elapsedMs": 22.619,
+        "responseBytes": 196608
+      }
+    },
+    {
+      "route": "download file (32 KiB)",
+      "method": "GET",
+      "serial": {
+        "label": "download file (32 KiB) serial",
+        "samples": 12,
+        "successes": 12,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 12
+        },
+        "avgMs": 14.921,
+        "p50Ms": 15.403,
+        "p95Ms": 15.876,
+        "p99Ms": 15.876,
+        "minMs": 8.752,
+        "maxMs": 15.876,
+        "requestsPerSecond": 67,
+        "elapsedMs": 179.104,
+        "responseBytes": 393216
+      },
+      "concurrency4": {
+        "label": "download file (32 KiB) concurrency=4",
+        "samples": 12,
+        "successes": 12,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 12
+        },
+        "avgMs": 8.521,
+        "p50Ms": 6.099,
+        "p95Ms": 17.377,
+        "p99Ms": 17.377,
+        "minMs": 1.984,
+        "maxMs": 17.377,
+        "requestsPerSecond": 454.06,
+        "elapsedMs": 26.428,
+        "responseBytes": 393216
+      }
+    },
+    {
+      "route": "download request (cached file)",
+      "method": "POST",
+      "serial": {
+        "label": "download request (cached file) serial",
+        "samples": 12,
+        "successes": 12,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 12
+        },
+        "avgMs": 14.632,
+        "p50Ms": 15.4,
+        "p95Ms": 15.893,
+        "p99Ms": 15.893,
+        "minMs": 5.722,
+        "maxMs": 15.893,
+        "requestsPerSecond": 68.33,
+        "elapsedMs": 175.631,
+        "responseBytes": 1632
+      },
+      "concurrency4": {
+        "label": "download request (cached file) concurrency=4",
+        "samples": 12,
+        "successes": 12,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 12
+        },
+        "avgMs": 6.485,
+        "p50Ms": 2.007,
+        "p95Ms": 16.258,
+        "p99Ms": 16.258,
+        "minMs": 1.475,
+        "maxMs": 16.258,
+        "requestsPerSecond": 587.64,
+        "elapsedMs": 20.421,
+        "responseBytes": 1632
+      }
+    },
+    {
+      "route": "cached search (fixture-only cold fill)",
+      "method": "GET",
+      "serial": {
+        "label": "cached search (fixture-only cold fill) serial",
+        "samples": 10,
+        "successes": 10,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 10
+        },
+        "avgMs": 29.321,
+        "p50Ms": 15.132,
+        "p95Ms": 185.449,
+        "p99Ms": 185.449,
+        "minMs": 1.396,
+        "maxMs": 185.449,
+        "requestsPerSecond": 34.1,
+        "elapsedMs": 293.26,
+        "responseBytes": 4020
+      },
+      "concurrency4": {
+        "label": "cached search (fixture-only cold fill) concurrency=4",
+        "samples": 10,
+        "successes": 10,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 10
+        },
+        "avgMs": 9.023,
+        "p50Ms": 4.121,
+        "p95Ms": 17.954,
+        "p99Ms": 17.954,
+        "minMs": 3.738,
+        "maxMs": 17.954,
+        "requestsPerSecond": 416.96,
+        "elapsedMs": 23.983,
+        "responseBytes": 4020
+      },
+      "coldRequestMs": 185.449
+    },
+    {
+      "route": "metrics endpoint",
+      "method": "GET",
+      "serial": {
+        "label": "metrics endpoint serial",
+        "samples": 12,
+        "successes": 12,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 12
+        },
+        "avgMs": 13.348,
+        "p50Ms": 15.291,
+        "p95Ms": 16.068,
+        "p99Ms": 16.068,
+        "minMs": 1.739,
+        "maxMs": 16.068,
+        "requestsPerSecond": 74.89,
+        "elapsedMs": 160.229,
+        "responseBytes": 20001
+      },
+      "concurrency4": {
+        "label": "metrics endpoint concurrency=4",
+        "samples": 12,
+        "successes": 12,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 12
+        },
+        "avgMs": 6.694,
+        "p50Ms": 1.836,
+        "p95Ms": 17.069,
+        "p99Ms": 17.069,
+        "minMs": 1.664,
+        "maxMs": 17.069,
+        "requestsPerSecond": 573.32,
+        "elapsedMs": 20.931,
+        "responseBytes": 20136
+      }
+    },
+    {
+      "route": "login (scrypt verification)",
+      "method": "POST",
+      "serial": {
+        "label": "login serial",
+        "samples": 8,
+        "successes": 8,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 8
+        },
+        "avgMs": 48.124,
+        "p50Ms": 45.838,
+        "p95Ms": 61.686,
+        "p99Ms": 61.686,
+        "minMs": 36.444,
+        "maxMs": 61.686,
+        "requestsPerSecond": 20.78,
+        "elapsedMs": 385.047,
+        "responseBytes": 2056
+      },
+      "concurrency4": {
+        "label": "login concurrency=4",
+        "samples": 4,
+        "successes": 4,
+        "errors": 0,
+        "errorRatePct": 0,
+        "statuses": {
+          "200": 4
+        },
+        "avgMs": 92.162,
+        "p50Ms": 76.868,
+        "p95Ms": 137.174,
+        "p99Ms": 137.174,
+        "minMs": 47.052,
+        "maxMs": 137.174,
+        "requestsPerSecond": 29.06,
+        "elapsedMs": 137.629,
+        "responseBytes": 1028
+      }
+    }
+  ],
+  "upstreamFixtures": [
+    {
+      "host": "accounts.spotify.com",
+      "path": "/api/token",
+      "elapsedMs": 66.619,
+      "status": 200
+    },
+    {
+      "host": "api.spotify.com",
+      "path": "/v1/search",
+      "elapsedMs": 50.379,
+      "status": 200
+    },
+    {
+      "host": "www.youtube.com",
+      "path": "/youtubei/v1/search",
+      "elapsedMs": 62.455,
+      "status": 200
+    },
+    {
+      "host": "www.youtube.com",
+      "path": "/youtubei/v1/search",
+      "elapsedMs": 62.713,
+      "status": 200
+    },
+    {
+      "host": "api-v2.soundcloud.com",
+      "path": "/search/tracks",
+      "elapsedMs": 62.774,
+      "status": 200
+    }
+  ],
+  "process": {
+    "workloadWallMs": 3319.936,
+    "cpuMs": 797,
+    "cpuUtilizationPct": 24.01,
+    "rssBeforeMb": 68.4,
+    "rssAfterMb": 82.19,
+    "sampledPeakRssMb": 86.41,
+    "heapBeforeMb": 13.61,
+    "heapAfterMb": 19.29
+  },
+  "sqlite": {
+    "integrityCheck": "ok",
+    "foreignKeyViolations": [],
+    "plans": [
+      {
+        "name": "track lookup",
+        "detail": [
+          "SEARCH t USING INDEX sqlite_autoindex_tracks_1 (id=?)"
+        ]
+      },
+      {
+        "name": "downloaded library page with user favorite flags",
+        "detail": [
+          "SEARCH t USING INDEX idx_tracks_downloaded_created (is_downloaded=?)",
+          "CORRELATED SCALAR SUBQUERY 1",
+          "SEARCH f USING COVERING INDEX sqlite_autoindex_favorites_1 (user_id=? AND track_id=?)"
+        ]
+      },
+      {
+        "name": "downloaded track count",
+        "detail": [
+          "SEARCH tracks USING COVERING INDEX idx_tracks_downloaded_created (is_downloaded=?)"
+        ]
+      },
+      {
+        "name": "favorites page",
+        "detail": [
+          "SEARCH f USING INDEX idx_favorites_user_created (user_id=?)",
+          "SEARCH t USING INDEX sqlite_autoindex_tracks_1 (id=?)"
+        ]
+      },
+      {
+        "name": "favorite count",
+        "detail": [
+          "SEARCH favorites USING COVERING INDEX idx_favorites_user_created (user_id=?)"
+        ]
+      },
+      {
+        "name": "history page",
+        "detail": [
+          "SEARCH h USING INDEX idx_history_user_played (user_id=?)",
+          "SEARCH t USING INDEX sqlite_autoindex_tracks_1 (id=?)",
+          "CORRELATED SCALAR SUBQUERY 1",
+          "SEARCH f USING COVERING INDEX sqlite_autoindex_favorites_1 (user_id=? AND track_id=?)"
+        ]
+      },
+      {
+        "name": "playlist list and track counts",
+        "detail": [
+          "SEARCH p USING INDEX idx_playlists_user_updated (user_id=?)",
+          "SEARCH pt USING COVERING INDEX idx_playlist_tracks_position (playlist_id=?) LEFT-JOIN",
+          "USE TEMP B-TREE FOR GROUP BY",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ]
+      },
+      {
+        "name": "playlist detail tracks",
+        "detail": [
+          "SEARCH pt USING INDEX idx_playlist_tracks_position (playlist_id=?)",
+          "SEARCH t USING INDEX sqlite_autoindex_tracks_1 (id=?)",
+          "CORRELATED SCALAR SUBQUERY 1",
+          "SEARCH f USING COVERING INDEX sqlite_autoindex_favorites_1 (user_id=? AND track_id=?)"
+        ]
+      },
+      {
+        "name": "session lookup",
+        "detail": [
+          "SEARCH s USING INDEX sqlite_autoindex_sessions_1 (token_hash=?)",
+          "SEARCH u USING INDEX sqlite_autoindex_users_1 (id=?)"
+        ]
+      }
+    ],
+    "serverPragmas": {
+      "journalMode": "wal",
+      "synchronous": 1,
+      "foreignKeys": 1,
+      "busyTimeoutMs": 5000,
+      "tempStore": 2,
+      "mmapSizeBytes": 268435456
+    }
+  },
+  "warning": "Small bounded local sample; timing is specific to this host and dataset. Provider timings are fixture-only."
+}

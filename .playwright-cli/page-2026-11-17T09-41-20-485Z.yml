@@ -1,0 +1,1113 @@
+- generic [ref=f1e3]:
+  - complementary "Ana Gezinme ve Kitaplık" [ref=f1e4]:
+    - generic [ref=f1e5]:
+      - link "Wavebox ana sayfasına git" [ref=f1e6] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f1e10]:
+          - generic [ref=f1e11]: Wavebox
+          - generic [ref=f1e12]: Studio
+      - button "Kenar çubuğunu daralt" [ref=f1e13] [cursor=pointer]
+    - navigation "Ana Bölümler" [ref=f1e17]:
+      - link "Ana sayfa" [ref=f1e18] [cursor=pointer]:
+        - /url: /
+      - link "Ara" [ref=f1e23] [cursor=pointer]:
+        - /url: /search
+      - link "Kitaplık" [ref=f1e28] [cursor=pointer]:
+        - /url: /library
+    - navigation "Kitaplık Kısayolları" [ref=f1e32]:
+      - link "Beğenilen Şarkılar" [ref=f1e33] [cursor=pointer]:
+        - /url: /library?tab=favorites
+      - link "Son Dinlenenler" [ref=f1e37] [cursor=pointer]:
+        - /url: /library?tab=history
+      - link "İndirilenler" [ref=f1e42] [cursor=pointer]:
+        - /url: /library?tab=library
+    - generic [ref=f1e47]:
+      - generic [ref=f1e48]:
+        - generic [ref=f1e49]: Listeler
+        - button "Yeni çalma listesi oluştur" [ref=f1e50] [cursor=pointer]
+      - paragraph [ref=f1e53]: Henüz liste yok. + butonuna tıklayarak ilk listeni oluştur.
+    - button "Tema Ayarları" [ref=f1e54] [cursor=pointer]
+  - banner "Üst Başlık Çubuğu" [ref=f1e59]:
+    - generic [ref=f1e60]:
+      - button "Menüyü daralt" [ref=f1e61] [cursor=pointer]
+      - button "Geri git" [ref=f1e63] [cursor=pointer]
+      - button "İleri git" [ref=f1e66] [cursor=pointer]
+    - search [ref=f1e69]:
+      - textbox "Müzik kataloğunda ara" [ref=f1e73]:
+        - /placeholder: Şarkı, sanatçı veya albüm ara…
+        - text: TAK TAK TAK
+      - button "Aramayı temizle" [ref=f1e74] [cursor=pointer]
+    - generic [ref=f1e78]:
+      - button "Tema ve görünüm ayarları" [ref=f1e79] [cursor=pointer]
+      - button "Şu An Çalıyor panelini aç" [ref=f1e83] [cursor=pointer]
+      - button "Giriş yap veya kayıt ol" [ref=f1e86] [cursor=pointer]:
+        - strong [ref=f1e92]: Giriş Yap
+  - main [ref=f1e93]:
+    - generic [ref=f1e99]:
+      - generic [ref=f1e100]: Keşif & Arama
+      - heading "Ne Dinlemek İstersin?" [level=1] [ref=f1e104]
+      - paragraph [ref=f1e105]: Şarkı, sanatçı veya albüm arayın ya da doğrudan Spotify bağlantısı yapıştırın.
+      - generic [ref=f1e106]:
+        - textbox "Spotify URL" [ref=f1e112]:
+          - /placeholder: Spotify parça/albüm/playlist bağlantısı yapıştır…
+        - button "İçe Aktar" [ref=f1e113] [cursor=pointer]
+      - generic [ref=f1e128]:
+        - generic [ref=f1e129]:
+          - generic [ref=f1e130]:
+            - heading "En İyi Sonuç" [level=2] [ref=f1e131]
+            - generic [ref=f1e132] [cursor=pointer]:
+              - img "TAK TAK TAK kapağı" [ref=f1e135]
+              - generic [ref=f1e136]:
+                - heading "TAK TAK TAK" [level=3] [ref=f1e137]
+                - paragraph [ref=f1e138]:
+                  - text: Lvbel C5, AKDO ·
+                  - generic [ref=f1e139]: Şarkı
+              - button "Hemen Çal" [active] [ref=f1e140]
+          - generic [ref=f1e141]:
+            - heading "Şarkılar" [level=2] [ref=f1e142]
+            - table [ref=f1e145]:
+              - rowgroup [ref=f1e146]:
+                - row [ref=f1e147]:
+                  - columnheader "#" [ref=f1e148]
+                  - columnheader "Başlık" [ref=f1e149]
+                  - columnheader "Süre" [ref=f1e150]
+                  - columnheader "İşlemler" [ref=f1e151]
+              - rowgroup [ref=f1e152]:
+                - row [ref=f1e1610]:
+                  - cell [ref=f1e1611]:
+                    - button "TAK TAK TAK duraklat" [ref=f1e1612] [cursor=pointer]
+                  - cell "TAK TAK TAK kapağı TAK TAK TAK Lvbel C5, AKDO" [ref=f1e157]:
+                    - generic [ref=f1e158]:
+                      - img "TAK TAK TAK kapağı" [ref=f1e161]
+                      - generic [ref=f1e162]:
+                        - generic [ref=f1e163]: TAK TAK TAK
+                        - generic [ref=f1e164]: Lvbel C5, AKDO
+                  - cell "1:30" [ref=f1e165]
+                  - cell [ref=f1e166]:
+                    - generic [ref=f1e167]:
+                      - button "Favorilere ekle" [ref=f1e168] [cursor=pointer]
+                      - button "TAK TAK TAK için seçenekler" [ref=f1e171] [cursor=pointer]
+                - row [ref=f1e176]:
+                  - cell [ref=f1e177]:
+                    - button "COOOK PARDON çal" [ref=f1e178] [cursor=pointer]:
+                      - generic [ref=f1e179]: "2"
+                  - cell "COOOK PARDON kapağı COOOK PARDON Lvbel C5, AKDO" [ref=f1e180]:
+                    - generic [ref=f1e181]:
+                      - img "COOOK PARDON kapağı" [ref=f1e184]
+                      - generic [ref=f1e185]:
+                        - generic [ref=f1e186]: COOOK PARDON
+                        - generic [ref=f1e187]: Lvbel C5, AKDO
+                  - cell "1:32" [ref=f1e188]
+                  - cell [ref=f1e189]:
+                    - generic [ref=f1e190]:
+                      - button "Favorilere ekle" [ref=f1e191] [cursor=pointer]
+                      - button "COOOK PARDON için seçenekler" [ref=f1e194] [cursor=pointer]
+                - row [ref=f1e199]:
+                  - cell [ref=f1e200]:
+                    - button "TAK TAK TAK 2.0 çal" [ref=f1e201] [cursor=pointer]:
+                      - generic [ref=f1e202]: "3"
+                  - cell "TAK TAK TAK 2.0 kapağı TAK TAK TAK 2.0 cyka" [ref=f1e203]:
+                    - generic [ref=f1e204]:
+                      - img "TAK TAK TAK 2.0 kapağı" [ref=f1e207]
+                      - generic [ref=f1e208]:
+                        - generic [ref=f1e209]: TAK TAK TAK 2.0
+                        - generic [ref=f1e210]: cyka
+                  - cell "2:29" [ref=f1e211]
+                  - cell [ref=f1e212]:
+                    - generic [ref=f1e213]:
+                      - button "Favorilere ekle" [ref=f1e214] [cursor=pointer]
+                      - button "TAK TAK TAK 2.0 için seçenekler" [ref=f1e217] [cursor=pointer]
+                - row [ref=f1e222]:
+                  - cell [ref=f1e223]:
+                    - button "Yerinde Dur çal" [ref=f1e224] [cursor=pointer]:
+                      - generic [ref=f1e225]: "4"
+                  - cell "Yerinde Dur kapağı Yerinde Dur Sefo, Demet Akalın" [ref=f1e226]:
+                    - generic [ref=f1e227]:
+                      - img "Yerinde Dur kapağı" [ref=f1e230]
+                      - generic [ref=f1e231]:
+                        - generic [ref=f1e232]: Yerinde Dur
+                        - generic [ref=f1e233]: Sefo, Demet Akalın
+                  - cell "2:28" [ref=f1e234]
+                  - cell [ref=f1e235]:
+                    - generic [ref=f1e236]:
+                      - button "Favorilere ekle" [ref=f1e237] [cursor=pointer]
+                      - button "Yerinde Dur için seçenekler" [ref=f1e240] [cursor=pointer]
+                - row [ref=f1e245]:
+                  - cell [ref=f1e246]:
+                    - button "NALAKA çal" [ref=f1e247] [cursor=pointer]:
+                      - generic [ref=f1e248]: "5"
+                  - cell "NALAKA kapağı NALAKA KÖK$VL" [ref=f1e249]:
+                    - generic [ref=f1e250]:
+                      - img "NALAKA kapağı" [ref=f1e253]
+                      - generic [ref=f1e254]:
+                        - generic [ref=f1e255]: NALAKA
+                        - generic [ref=f1e256]: KÖK$VL
+                  - cell "1:46" [ref=f1e257]
+                  - cell [ref=f1e258]:
+                    - generic [ref=f1e259]:
+                      - button "Favorilere ekle" [ref=f1e260] [cursor=pointer]
+                      - button "NALAKA için seçenekler" [ref=f1e263] [cursor=pointer]
+        - generic [ref=f1e268]:
+          - generic [ref=f1e270]:
+            - heading "Sanatçılar" [level=2] [ref=f1e271]
+            - paragraph [ref=f1e272]: Eşleşen sanatçı profilleri · İlk 12 gösteriliyor
+          - generic [ref=f1e273]:
+            - article [ref=f1e274] [cursor=pointer]:
+              - link "Lvbel C5, AKDO (SANATÇI) ayrıntılarını aç" [ref=f1e275]:
+                - /url: /artist/Lvbel%20C5%2C%20AKDO
+                - img "Lvbel C5, AKDO kapağı" [ref=f1e278]
+                - generic "Lvbel C5, AKDO" [ref=f1e279]
+                - generic [ref=f1e280]: SANATÇI
+              - button "Lvbel C5, AKDO çal"
+            - article [ref=f1e281] [cursor=pointer]:
+              - link "cyka (SANATÇI) ayrıntılarını aç" [ref=f1e282]:
+                - /url: /artist/cyka
+                - img "cyka kapağı" [ref=f1e285]
+                - generic "cyka" [ref=f1e286]
+                - generic [ref=f1e287]: SANATÇI
+              - button "cyka çal"
+            - article [ref=f1e288] [cursor=pointer]:
+              - link "Sefo, Demet Akalın (SANATÇI) ayrıntılarını aç" [ref=f1e289]:
+                - /url: /artist/Sefo%2C%20Demet%20Akal%C4%B1n
+                - img "Sefo, Demet Akalın kapağı" [ref=f1e292]
+                - generic "Sefo, Demet Akalın" [ref=f1e293]
+                - generic [ref=f1e294]: SANATÇI
+              - button "Sefo, Demet Akalın çal"
+            - article [ref=f1e295] [cursor=pointer]:
+              - link "KÖK$VL (SANATÇI) ayrıntılarını aç" [ref=f1e296]:
+                - /url: /artist/K%C3%96K%24VL
+                - img "KÖK$VL kapağı" [ref=f1e299]
+                - generic "KÖK$VL" [ref=f1e300]
+                - generic [ref=f1e301]: SANATÇI
+              - button "KÖK$VL çal"
+            - article [ref=f1e302] [cursor=pointer]:
+              - link "akqshi, Xawira, 90's Jazz Cover (SANATÇI) ayrıntılarını aç" [ref=f1e303]:
+                - /url: /artist/akqshi%2C%20Xawira%2C%2090's%20Jazz%20Cover
+                - img "akqshi, Xawira, 90's Jazz Cover kapağı" [ref=f1e306]
+                - generic "akqshi, Xawira, 90's Jazz Cover" [ref=f1e307]
+                - generic [ref=f1e308]: SANATÇI
+              - button "akqshi, Xawira, 90's Jazz Cover çal"
+            - article [ref=f1e309] [cursor=pointer]:
+              - link "HIMXN, Nulteex (SANATÇI) ayrıntılarını aç" [ref=f1e310]:
+                - /url: /artist/HIMXN%2C%20Nulteex
+                - img "HIMXN, Nulteex kapağı" [ref=f1e313]
+                - generic "HIMXN, Nulteex" [ref=f1e314]
+                - generic [ref=f1e315]: SANATÇI
+              - button "HIMXN, Nulteex çal"
+            - article [ref=f1e316] [cursor=pointer]:
+              - link "Psyeditx (SANATÇI) ayrıntılarını aç" [ref=f1e317]:
+                - /url: /artist/Psyeditx
+                - img "Psyeditx kapağı" [ref=f1e320]
+                - generic "Psyeditx" [ref=f1e321]
+                - generic [ref=f1e322]: SANATÇI
+              - button "Psyeditx çal"
+            - article [ref=f1e323] [cursor=pointer]:
+              - link "Şubadap Çocuk (SANATÇI) ayrıntılarını aç" [ref=f1e324]:
+                - /url: /artist/%C5%9Eubadap%20%C3%87ocuk
+                - img "Şubadap Çocuk kapağı" [ref=f1e327]
+                - generic "Şubadap Çocuk" [ref=f1e328]
+                - generic [ref=f1e329]: SANATÇI
+              - button "Şubadap Çocuk çal"
+            - article [ref=f1e330] [cursor=pointer]:
+              - link "Tekir (SANATÇI) ayrıntılarını aç" [ref=f1e331]:
+                - /url: /artist/Tekir
+                - img "Tekir kapağı" [ref=f1e334]
+                - generic "Tekir" [ref=f1e335]
+                - generic [ref=f1e336]: SANATÇI
+              - button "Tekir çal"
+            - article [ref=f1e337] [cursor=pointer]:
+              - link "DEHA INC. (SANATÇI) ayrıntılarını aç" [ref=f1e338]:
+                - /url: /artist/DEHA%20INC.
+                - img "DEHA INC. kapağı" [ref=f1e341]
+                - generic "DEHA INC." [ref=f1e342]
+                - generic [ref=f1e343]: SANATÇI
+              - button "DEHA INC. çal"
+            - article [ref=f1e344] [cursor=pointer]:
+              - link "Batuflex (SANATÇI) ayrıntılarını aç" [ref=f1e345]:
+                - /url: /artist/Batuflex
+                - img "Batuflex kapağı" [ref=f1e348]
+                - generic "Batuflex" [ref=f1e349]
+                - generic [ref=f1e350]: SANATÇI
+              - button "Batuflex çal"
+            - article [ref=f1e351] [cursor=pointer]:
+              - link "ardatoven, jaggedwya (SANATÇI) ayrıntılarını aç" [ref=f1e352]:
+                - /url: /artist/ardatoven%2C%20jaggedwya
+                - img "ardatoven, jaggedwya kapağı" [ref=f1e355]
+                - generic "ardatoven, jaggedwya" [ref=f1e356]
+                - generic [ref=f1e357]: SANATÇI
+              - button "ardatoven, jaggedwya çal"
+        - generic [ref=f1e358]:
+          - generic [ref=f1e360]:
+            - heading "Albümler" [level=2] [ref=f1e361]
+            - paragraph [ref=f1e362]: Eşleşen albüm kayıtları · İlk 12 gösteriliyor
+          - generic [ref=f1e363]:
+            - article [ref=f1e364] [cursor=pointer]:
+              - link "TAK TAK TAK (Lvbel C5, AKDO) ayrıntılarını aç" [ref=f1e365]:
+                - /url: /album/TAK%20TAK%20TAK?artist=Lvbel%20C5%2C%20AKDO
+                - img "TAK TAK TAK kapağı" [ref=f1e368]
+                - generic "TAK TAK TAK" [ref=f1e369]
+                - generic [ref=f1e370]: Lvbel C5, AKDO
+              - button "TAK TAK TAK çal"
+            - article [ref=f1e371] [cursor=pointer]:
+              - link "COOOK PARDON (Lvbel C5, AKDO) ayrıntılarını aç" [ref=f1e372]:
+                - /url: /album/COOOK%20PARDON?artist=Lvbel%20C5%2C%20AKDO
+                - img "COOOK PARDON kapağı" [ref=f1e375]
+                - generic "COOOK PARDON" [ref=f1e376]
+                - generic [ref=f1e377]: Lvbel C5, AKDO
+              - button "COOOK PARDON çal"
+            - article [ref=f1e378] [cursor=pointer]:
+              - link "TAK TAK TAK 2.0 (cyka) ayrıntılarını aç" [ref=f1e379]:
+                - /url: /album/TAK%20TAK%20TAK%202.0?artist=cyka
+                - img "TAK TAK TAK 2.0 kapağı" [ref=f1e382]
+                - generic "TAK TAK TAK 2.0" [ref=f1e383]
+                - generic [ref=f1e384]: cyka
+              - button "TAK TAK TAK 2.0 çal"
+            - article [ref=f1e385] [cursor=pointer]:
+              - link "Yerinde Dur (Sefo, Demet Akalın) ayrıntılarını aç" [ref=f1e386]:
+                - /url: /album/Yerinde%20Dur?artist=Sefo%2C%20Demet%20Akal%C4%B1n
+                - img "Yerinde Dur kapağı" [ref=f1e389]
+                - generic "Yerinde Dur" [ref=f1e390]
+                - generic [ref=f1e391]: Sefo, Demet Akalın
+              - button "Yerinde Dur çal"
+            - article [ref=f1e392] [cursor=pointer]:
+              - link "NALAKA (KÖK$VL) ayrıntılarını aç" [ref=f1e393]:
+                - /url: /album/NALAKA?artist=K%C3%96K%24VL
+                - img "NALAKA kapağı" [ref=f1e396]
+                - generic "NALAKA" [ref=f1e397]
+                - generic [ref=f1e398]: KÖK$VL
+              - button "NALAKA çal"
+            - article [ref=f1e399] [cursor=pointer]:
+              - link "LVBEL (akqshi, Xawira, 90's Jazz Cover) ayrıntılarını aç" [ref=f1e400]:
+                - /url: /album/LVBEL?artist=akqshi%2C%20Xawira%2C%2090's%20Jazz%20Cover
+                - img "LVBEL kapağı" [ref=f1e403]
+                - generic "LVBEL" [ref=f1e404]
+                - generic [ref=f1e405]: akqshi, Xawira, 90's Jazz Cover
+              - button "LVBEL çal"
+            - article [ref=f1e406] [cursor=pointer]:
+              - link "TAK TAK (HIMXN, Nulteex) ayrıntılarını aç" [ref=f1e407]:
+                - /url: /album/TAK%20TAK?artist=HIMXN%2C%20Nulteex
+                - img "TAK TAK kapağı" [ref=f1e410]
+                - generic "TAK TAK" [ref=f1e411]
+                - generic [ref=f1e412]: HIMXN, Nulteex
+              - button "TAK TAK çal"
+            - article [ref=f1e413] [cursor=pointer]:
+              - link "vODKA BELUGA (Lvbel C5, AKDO) ayrıntılarını aç" [ref=f1e414]:
+                - /url: /album/vODKA%20BELUGA?artist=Lvbel%20C5%2C%20AKDO
+                - img "vODKA BELUGA kapağı" [ref=f1e417]
+                - generic "vODKA BELUGA" [ref=f1e418]
+                - generic [ref=f1e419]: Lvbel C5, AKDO
+              - button "vODKA BELUGA çal"
+            - article [ref=f1e420] [cursor=pointer]:
+              - link "TAK TAK TAK (Remix) (Psyeditx) ayrıntılarını aç" [ref=f1e421]:
+                - /url: /album/TAK%20TAK%20TAK%20(Remix)?artist=Psyeditx
+                - img "TAK TAK TAK (Remix) kapağı" [ref=f1e424]
+                - generic "TAK TAK TAK (Remix)" [ref=f1e425]
+                - generic [ref=f1e426]: Psyeditx
+              - button "TAK TAK TAK (Remix) çal"
+            - article [ref=f1e427] [cursor=pointer]:
+              - link "Kabuk Kırma Partisi (Şubadap Çocuk) ayrıntılarını aç" [ref=f1e428]:
+                - /url: /album/Kabuk%20K%C4%B1rma%20Partisi?artist=%C5%9Eubadap%20%C3%87ocuk
+                - img "Kabuk Kırma Partisi kapağı" [ref=f1e431]
+                - generic "Kabuk Kırma Partisi" [ref=f1e432]
+                - generic [ref=f1e433]: Şubadap Çocuk
+              - button "Kabuk Kırma Partisi çal"
+            - article [ref=f1e434] [cursor=pointer]:
+              - link "Sıradaki Gelsin (Tekir) ayrıntılarını aç" [ref=f1e435]:
+                - /url: /album/S%C4%B1radaki%20Gelsin?artist=Tekir
+                - img "Sıradaki Gelsin kapağı" [ref=f1e438]
+                - generic "Sıradaki Gelsin" [ref=f1e439]
+                - generic [ref=f1e440]: Tekir
+              - button "Sıradaki Gelsin çal"
+            - article [ref=f1e441] [cursor=pointer]:
+              - link "HELLBOY (DEHA INC.) ayrıntılarını aç" [ref=f1e442]:
+                - /url: /album/HELLBOY?artist=DEHA%20INC.
+                - img "HELLBOY kapağı" [ref=f1e445]
+                - generic "HELLBOY" [ref=f1e446]
+                - generic [ref=f1e447]: DEHA INC.
+              - button "HELLBOY çal"
+        - generic [ref=f1e448]:
+          - heading "Tüm Şarkı Sonuçları (50)" [level=2] [ref=f1e449]
+          - table [ref=f1e452]:
+            - rowgroup [ref=f1e453]:
+              - row [ref=f1e454]:
+                - columnheader "#" [ref=f1e455]
+                - columnheader "Başlık" [ref=f1e456]
+                - columnheader "Süre" [ref=f1e457]
+                - columnheader "İşlemler" [ref=f1e458]
+            - rowgroup [ref=f1e459]:
+              - row [ref=f1e1616]:
+                - cell [ref=f1e1617]:
+                  - button "TAK TAK TAK duraklat" [ref=f1e1618] [cursor=pointer]
+                - cell "TAK TAK TAK kapağı TAK TAK TAK Lvbel C5, AKDO" [ref=f1e464]:
+                  - generic [ref=f1e465]:
+                    - img "TAK TAK TAK kapağı" [ref=f1e468]
+                    - generic [ref=f1e469]:
+                      - generic [ref=f1e470]: TAK TAK TAK
+                      - generic [ref=f1e471]: Lvbel C5, AKDO
+                - cell "1:30" [ref=f1e472]
+                - cell [ref=f1e473]:
+                  - generic [ref=f1e474]:
+                    - button "Favorilere ekle" [ref=f1e475] [cursor=pointer]
+                    - button "TAK TAK TAK için seçenekler" [ref=f1e478] [cursor=pointer]
+              - row [ref=f1e483]:
+                - cell [ref=f1e484]:
+                  - button "COOOK PARDON çal" [ref=f1e485] [cursor=pointer]:
+                    - generic [ref=f1e486]: "2"
+                - cell "COOOK PARDON kapağı COOOK PARDON Lvbel C5, AKDO" [ref=f1e487]:
+                  - generic [ref=f1e488]:
+                    - img "COOOK PARDON kapağı" [ref=f1e491]
+                    - generic [ref=f1e492]:
+                      - generic [ref=f1e493]: COOOK PARDON
+                      - generic [ref=f1e494]: Lvbel C5, AKDO
+                - cell "1:32" [ref=f1e495]
+                - cell [ref=f1e496]:
+                  - generic [ref=f1e497]:
+                    - button "Favorilere ekle" [ref=f1e498] [cursor=pointer]
+                    - button "COOOK PARDON için seçenekler" [ref=f1e501] [cursor=pointer]
+              - row [ref=f1e506]:
+                - cell [ref=f1e507]:
+                  - button "TAK TAK TAK 2.0 çal" [ref=f1e508] [cursor=pointer]:
+                    - generic [ref=f1e509]: "3"
+                - cell "TAK TAK TAK 2.0 kapağı TAK TAK TAK 2.0 cyka" [ref=f1e510]:
+                  - generic [ref=f1e511]:
+                    - img "TAK TAK TAK 2.0 kapağı" [ref=f1e514]
+                    - generic [ref=f1e515]:
+                      - generic [ref=f1e516]: TAK TAK TAK 2.0
+                      - generic [ref=f1e517]: cyka
+                - cell "2:29" [ref=f1e518]
+                - cell [ref=f1e519]:
+                  - generic [ref=f1e520]:
+                    - button "Favorilere ekle" [ref=f1e521] [cursor=pointer]
+                    - button "TAK TAK TAK 2.0 için seçenekler" [ref=f1e524] [cursor=pointer]
+              - row [ref=f1e529]:
+                - cell [ref=f1e530]:
+                  - button "Yerinde Dur çal" [ref=f1e531] [cursor=pointer]:
+                    - generic [ref=f1e532]: "4"
+                - cell "Yerinde Dur kapağı Yerinde Dur Sefo, Demet Akalın" [ref=f1e533]:
+                  - generic [ref=f1e534]:
+                    - img "Yerinde Dur kapağı" [ref=f1e537]
+                    - generic [ref=f1e538]:
+                      - generic [ref=f1e539]: Yerinde Dur
+                      - generic [ref=f1e540]: Sefo, Demet Akalın
+                - cell "2:28" [ref=f1e541]
+                - cell [ref=f1e542]:
+                  - generic [ref=f1e543]:
+                    - button "Favorilere ekle" [ref=f1e544] [cursor=pointer]
+                    - button "Yerinde Dur için seçenekler" [ref=f1e547] [cursor=pointer]
+              - row [ref=f1e552]:
+                - cell [ref=f1e553]:
+                  - button "NALAKA çal" [ref=f1e554] [cursor=pointer]:
+                    - generic [ref=f1e555]: "5"
+                - cell "NALAKA kapağı NALAKA KÖK$VL" [ref=f1e556]:
+                  - generic [ref=f1e557]:
+                    - img "NALAKA kapağı" [ref=f1e560]
+                    - generic [ref=f1e561]:
+                      - generic [ref=f1e562]: NALAKA
+                      - generic [ref=f1e563]: KÖK$VL
+                - cell "1:46" [ref=f1e564]
+                - cell [ref=f1e565]:
+                  - generic [ref=f1e566]:
+                    - button "Favorilere ekle" [ref=f1e567] [cursor=pointer]
+                    - button "NALAKA için seçenekler" [ref=f1e570] [cursor=pointer]
+              - row [ref=f1e575]:
+                - cell [ref=f1e576]:
+                  - button "TAK TAK TAK - 1960's Motown Soul çal" [ref=f1e577] [cursor=pointer]:
+                    - generic [ref=f1e578]: "6"
+                - cell "TAK TAK TAK - 1960's Motown Soul kapağı TAK TAK TAK - 1960's Motown Soul akqshi, Xawira, 90's Jazz Cover" [ref=f1e579]:
+                  - generic [ref=f1e580]:
+                    - img "TAK TAK TAK - 1960's Motown Soul kapağı" [ref=f1e583]
+                    - generic [ref=f1e584]:
+                      - generic [ref=f1e585]: TAK TAK TAK - 1960's Motown Soul
+                      - generic [ref=f1e586]: akqshi, Xawira, 90's Jazz Cover
+                - cell "2:19" [ref=f1e587]
+                - cell [ref=f1e588]:
+                  - generic [ref=f1e589]:
+                    - button "Favorilere ekle" [ref=f1e590] [cursor=pointer]
+                    - button "TAK TAK TAK - 1960's Motown Soul için seçenekler" [ref=f1e593] [cursor=pointer]
+              - row [ref=f1e598]:
+                - cell [ref=f1e599]:
+                  - button "TAK TAK - Super Slowed + Reverb çal" [ref=f1e600] [cursor=pointer]:
+                    - generic [ref=f1e601]: "7"
+                - cell "TAK TAK - Super Slowed + Reverb kapağı TAK TAK - Super Slowed + Reverb HIMXN, Nulteex" [ref=f1e602]:
+                  - generic [ref=f1e603]:
+                    - img "TAK TAK - Super Slowed + Reverb kapağı" [ref=f1e606]
+                    - generic [ref=f1e607]:
+                      - generic [ref=f1e608]: TAK TAK - Super Slowed + Reverb
+                      - generic [ref=f1e609]: HIMXN, Nulteex
+                - cell "2:12" [ref=f1e610]
+                - cell [ref=f1e611]:
+                  - generic [ref=f1e612]:
+                    - button "Favorilere ekle" [ref=f1e613] [cursor=pointer]
+                    - button "TAK TAK - Super Slowed + Reverb için seçenekler" [ref=f1e616] [cursor=pointer]
+              - row [ref=f1e621]:
+                - cell [ref=f1e622]:
+                  - button "vODKA BELUGA çal" [ref=f1e623] [cursor=pointer]:
+                    - generic [ref=f1e624]: "8"
+                - cell "vODKA BELUGA kapağı vODKA BELUGA Lvbel C5, AKDO" [ref=f1e625]:
+                  - generic [ref=f1e626]:
+                    - img "vODKA BELUGA kapağı" [ref=f1e629]
+                    - generic [ref=f1e630]:
+                      - generic [ref=f1e631]: vODKA BELUGA
+                      - generic [ref=f1e632]: Lvbel C5, AKDO
+                - cell "2:01" [ref=f1e633]
+                - cell [ref=f1e634]:
+                  - generic [ref=f1e635]:
+                    - button "Favorilere ekle" [ref=f1e636] [cursor=pointer]
+                    - button "vODKA BELUGA için seçenekler" [ref=f1e639] [cursor=pointer]
+              - row [ref=f1e644]:
+                - cell [ref=f1e645]:
+                  - button "TAK TAK TAK - Remix çal" [ref=f1e646] [cursor=pointer]:
+                    - generic [ref=f1e647]: "9"
+                - cell "TAK TAK TAK - Remix kapağı TAK TAK TAK - Remix Psyeditx" [ref=f1e648]:
+                  - generic [ref=f1e649]:
+                    - img "TAK TAK TAK - Remix kapağı" [ref=f1e652]
+                    - generic [ref=f1e653]:
+                      - generic [ref=f1e654]: TAK TAK TAK - Remix
+                      - generic [ref=f1e655]: Psyeditx
+                - cell "2:35" [ref=f1e656]
+                - cell [ref=f1e657]:
+                  - generic [ref=f1e658]:
+                    - button "Favorilere ekle" [ref=f1e659] [cursor=pointer]
+                    - button "TAK TAK TAK - Remix için seçenekler" [ref=f1e662] [cursor=pointer]
+              - row [ref=f1e667]:
+                - cell [ref=f1e668]:
+                  - button "Tak Tak Tak çal" [ref=f1e669] [cursor=pointer]:
+                    - generic [ref=f1e670]: "10"
+                - cell "Tak Tak Tak kapağı Tak Tak Tak Şubadap Çocuk" [ref=f1e671]:
+                  - generic [ref=f1e672]:
+                    - img "Tak Tak Tak kapağı" [ref=f1e675]
+                    - generic [ref=f1e676]:
+                      - generic [ref=f1e677]: Tak Tak Tak
+                      - generic [ref=f1e678]: Şubadap Çocuk
+                - cell "3:20" [ref=f1e679]
+                - cell [ref=f1e680]:
+                  - generic [ref=f1e681]:
+                    - button "Favorilere ekle" [ref=f1e682] [cursor=pointer]
+                    - button "Tak Tak Tak için seçenekler" [ref=f1e685] [cursor=pointer]
+              - row [ref=f1e690]:
+                - cell [ref=f1e691]:
+                  - button "Rak Tak Tak çal" [ref=f1e692] [cursor=pointer]:
+                    - generic [ref=f1e693]: "11"
+                - cell "Rak Tak Tak kapağı Rak Tak Tak Tekir" [ref=f1e694]:
+                  - generic [ref=f1e695]:
+                    - img "Rak Tak Tak kapağı" [ref=f1e698]
+                    - generic [ref=f1e699]:
+                      - generic [ref=f1e700]: Rak Tak Tak
+                      - generic [ref=f1e701]: Tekir
+                - cell "2:27" [ref=f1e702]
+                - cell [ref=f1e703]:
+                  - generic [ref=f1e704]:
+                    - button "Favorilere ekle" [ref=f1e705] [cursor=pointer]
+                    - button "Rak Tak Tak için seçenekler" [ref=f1e708] [cursor=pointer]
+              - row [ref=f1e713]:
+                - cell [ref=f1e714]:
+                  - button "TAKTAKTAK çal" [ref=f1e715] [cursor=pointer]:
+                    - generic [ref=f1e716]: "12"
+                - cell "TAKTAKTAK kapağı TAKTAKTAK DEHA INC." [ref=f1e717]:
+                  - generic [ref=f1e718]:
+                    - img "TAKTAKTAK kapağı" [ref=f1e721]
+                    - generic [ref=f1e722]:
+                      - generic [ref=f1e723]: TAKTAKTAK
+                      - generic [ref=f1e724]: DEHA INC.
+                - cell "1:08" [ref=f1e725]
+                - cell [ref=f1e726]:
+                  - generic [ref=f1e727]:
+                    - button "Favorilere ekle" [ref=f1e728] [cursor=pointer]
+                    - button "TAKTAKTAK için seçenekler" [ref=f1e731] [cursor=pointer]
+              - row [ref=f1e736]:
+                - cell [ref=f1e737]:
+                  - button "TANK TANK çal" [ref=f1e738] [cursor=pointer]:
+                    - generic [ref=f1e739]: "13"
+                - cell "TANK TANK kapağı TANK TANK Batuflex" [ref=f1e740]:
+                  - generic [ref=f1e741]:
+                    - img "TANK TANK kapağı" [ref=f1e744]
+                    - generic [ref=f1e745]:
+                      - generic [ref=f1e746]: TANK TANK
+                      - generic [ref=f1e747]: Batuflex
+                - cell "1:47" [ref=f1e748]
+                - cell [ref=f1e749]:
+                  - generic [ref=f1e750]:
+                    - button "Favorilere ekle" [ref=f1e751] [cursor=pointer]
+                    - button "TANK TANK için seçenekler" [ref=f1e754] [cursor=pointer]
+              - row [ref=f1e759]:
+                - cell [ref=f1e760]:
+                  - button "Tak Tak Tak 2.0 çal" [ref=f1e761] [cursor=pointer]:
+                    - generic [ref=f1e762]: "14"
+                - cell "Tak Tak Tak 2.0 kapağı Tak Tak Tak 2.0 ardatoven, jaggedwya" [ref=f1e763]:
+                  - generic [ref=f1e764]:
+                    - img "Tak Tak Tak 2.0 kapağı" [ref=f1e767]
+                    - generic [ref=f1e768]:
+                      - generic [ref=f1e769]: Tak Tak Tak 2.0
+                      - generic [ref=f1e770]: ardatoven, jaggedwya
+                - cell "1:08" [ref=f1e771]
+                - cell [ref=f1e772]:
+                  - generic [ref=f1e773]:
+                    - button "Favorilere ekle" [ref=f1e774] [cursor=pointer]
+                    - button "Tak Tak Tak 2.0 için seçenekler" [ref=f1e777] [cursor=pointer]
+              - row [ref=f1e782]:
+                - cell [ref=f1e783]:
+                  - button "Tak Tak çal" [ref=f1e784] [cursor=pointer]:
+                    - generic [ref=f1e785]: "15"
+                - cell "Tak Tak kapağı Tak Tak Davut Güloğlu" [ref=f1e786]:
+                  - generic [ref=f1e787]:
+                    - img "Tak Tak kapağı" [ref=f1e790]
+                    - generic [ref=f1e791]:
+                      - generic [ref=f1e792]: Tak Tak
+                      - generic [ref=f1e793]: Davut Güloğlu
+                - cell "4:59" [ref=f1e794]
+                - cell [ref=f1e795]:
+                  - generic [ref=f1e796]:
+                    - button "Favorilere ekle" [ref=f1e797] [cursor=pointer]
+                    - button "Tak Tak için seçenekler" [ref=f1e800] [cursor=pointer]
+              - row [ref=f1e805]:
+                - cell [ref=f1e806]:
+                  - button "BYE BYE çal" [ref=f1e807] [cursor=pointer]:
+                    - generic [ref=f1e808]: "16"
+                - cell "BYE BYE kapağı BYE BYE Era7capone, Murda" [ref=f1e809]:
+                  - generic [ref=f1e810]:
+                    - img "BYE BYE kapağı" [ref=f1e813]
+                    - generic [ref=f1e814]:
+                      - generic [ref=f1e815]: BYE BYE
+                      - generic [ref=f1e816]: Era7capone, Murda
+                - cell "2:43" [ref=f1e817]
+                - cell [ref=f1e818]:
+                  - generic [ref=f1e819]:
+                    - button "Favorilere ekle" [ref=f1e820] [cursor=pointer]
+                    - button "BYE BYE için seçenekler" [ref=f1e823] [cursor=pointer]
+              - row [ref=f1e828]:
+                - cell [ref=f1e829]:
+                  - button "BAGHDAD çal" [ref=f1e830] [cursor=pointer]:
+                    - generic [ref=f1e831]: "17"
+                - cell "BAGHDAD kapağı BAGHDAD D-azy" [ref=f1e832]:
+                  - generic [ref=f1e833]:
+                    - img "BAGHDAD kapağı" [ref=f1e836]
+                    - generic [ref=f1e837]:
+                      - generic [ref=f1e838]: BAGHDAD
+                      - generic [ref=f1e839]: D-azy
+                - cell "2:13" [ref=f1e840]
+                - cell [ref=f1e841]:
+                  - generic [ref=f1e842]:
+                    - button "Favorilere ekle" [ref=f1e843] [cursor=pointer]
+                    - button "BAGHDAD için seçenekler" [ref=f1e846] [cursor=pointer]
+              - row [ref=f1e851]:
+                - cell [ref=f1e852]:
+                  - button "Tak Tak Funk - Slowed çal" [ref=f1e853] [cursor=pointer]:
+                    - generic [ref=f1e854]: "18"
+                - cell "Tak Tak Funk - Slowed kapağı Tak Tak Funk - Slowed chipbagov, SCARIONIX, IMMORTAL PLAYA" [ref=f1e855]:
+                  - generic [ref=f1e856]:
+                    - img "Tak Tak Funk - Slowed kapağı" [ref=f1e859]
+                    - generic [ref=f1e860]:
+                      - generic [ref=f1e861]: Tak Tak Funk - Slowed
+                      - generic [ref=f1e862]: chipbagov, SCARIONIX, IMMORTAL PLAYA
+                - cell "1:33" [ref=f1e863]
+                - cell [ref=f1e864]:
+                  - generic [ref=f1e865]:
+                    - button "Favorilere ekle" [ref=f1e866] [cursor=pointer]
+                    - button "Tak Tak Funk - Slowed için seçenekler" [ref=f1e869] [cursor=pointer]
+              - row [ref=f1e874]:
+                - cell [ref=f1e875]:
+                  - button "YAPTIRICAZ TIRNAKLARINI çal" [ref=f1e876] [cursor=pointer]:
+                    - generic [ref=f1e877]: "19"
+                - cell "YAPTIRICAZ TIRNAKLARINI kapağı YAPTIRICAZ TIRNAKLARINI BLOK3" [ref=f1e878]:
+                  - generic [ref=f1e879]:
+                    - img "YAPTIRICAZ TIRNAKLARINI kapağı" [ref=f1e882]
+                    - generic [ref=f1e883]:
+                      - generic [ref=f1e884]: YAPTIRICAZ TIRNAKLARINI
+                      - generic [ref=f1e885]: BLOK3
+                - cell "2:21" [ref=f1e886]
+                - cell [ref=f1e887]:
+                  - generic [ref=f1e888]:
+                    - button "Favorilere ekle" [ref=f1e889] [cursor=pointer]
+                    - button "YAPTIRICAZ TIRNAKLARINI için seçenekler" [ref=f1e892] [cursor=pointer]
+              - row [ref=f1e897]:
+                - cell [ref=f1e898]:
+                  - button "TAK TAK TAK çal" [ref=f1e899] [cursor=pointer]:
+                    - generic [ref=f1e900]: "20"
+                - cell "TAK TAK TAK kapağı TAK TAK TAK Stacy Fadel" [ref=f1e901]:
+                  - generic [ref=f1e902]:
+                    - img "TAK TAK TAK kapağı" [ref=f1e905]
+                    - generic [ref=f1e906]:
+                      - generic [ref=f1e907]: TAK TAK TAK
+                      - generic [ref=f1e908]: Stacy Fadel
+                - cell "2:29" [ref=f1e909]
+                - cell [ref=f1e910]:
+                  - generic [ref=f1e911]:
+                    - button "Favorilere ekle" [ref=f1e912] [cursor=pointer]
+                    - button "TAK TAK TAK için seçenekler" [ref=f1e915] [cursor=pointer]
+              - row [ref=f1e920]:
+                - cell [ref=f1e921]:
+                  - button "Tak Tak Tak (feat. Tepki) çal" [ref=f1e922] [cursor=pointer]:
+                    - generic [ref=f1e923]: "21"
+                - cell "Tak Tak Tak (feat. Tepki) kapağı Tak Tak Tak (feat. Tepki) Emrah Karakuyu, Tepki" [ref=f1e924]:
+                  - generic [ref=f1e925]:
+                    - img "Tak Tak Tak (feat. Tepki) kapağı" [ref=f1e928]
+                    - generic [ref=f1e929]:
+                      - generic [ref=f1e930]: Tak Tak Tak (feat. Tepki)
+                      - generic [ref=f1e931]: Emrah Karakuyu, Tepki
+                - cell "3:50" [ref=f1e932]
+                - cell [ref=f1e933]:
+                  - generic [ref=f1e934]:
+                    - button "Favorilere ekle" [ref=f1e935] [cursor=pointer]
+                    - button "Tak Tak Tak (feat. Tepki) için seçenekler" [ref=f1e938] [cursor=pointer]
+              - row [ref=f1e943]:
+                - cell [ref=f1e944]:
+                  - button "TAK TAK - Slowed çal" [ref=f1e945] [cursor=pointer]:
+                    - generic [ref=f1e946]: "22"
+                - cell "TAK TAK - Slowed kapağı TAK TAK - Slowed HIMXN, Nulteex" [ref=f1e947]:
+                  - generic [ref=f1e948]:
+                    - img "TAK TAK - Slowed kapağı" [ref=f1e951]
+                    - generic [ref=f1e952]:
+                      - generic [ref=f1e953]: TAK TAK - Slowed
+                      - generic [ref=f1e954]: HIMXN, Nulteex
+                - cell "1:50" [ref=f1e955]
+                - cell [ref=f1e956]:
+                  - generic [ref=f1e957]:
+                    - button "Favorilere ekle" [ref=f1e958] [cursor=pointer]
+                    - button "TAK TAK - Slowed için seçenekler" [ref=f1e961] [cursor=pointer]
+              - row [ref=f1e966]:
+                - cell [ref=f1e967]:
+                  - button "Tak Tak Tak çal" [ref=f1e968] [cursor=pointer]:
+                    - generic [ref=f1e969]: "23"
+                - cell "Tak Tak Tak kapağı Tak Tak Tak Brothers Stoyanovi" [ref=f1e970]:
+                  - generic [ref=f1e971]:
+                    - img "Tak Tak Tak kapağı" [ref=f1e974]
+                    - generic [ref=f1e975]:
+                      - generic [ref=f1e976]: Tak Tak Tak
+                      - generic [ref=f1e977]: Brothers Stoyanovi
+                - cell "4:49" [ref=f1e978]
+                - cell [ref=f1e979]:
+                  - generic [ref=f1e980]:
+                    - button "Favorilere ekle" [ref=f1e981] [cursor=pointer]
+                    - button "Tak Tak Tak için seçenekler" [ref=f1e984] [cursor=pointer]
+              - row [ref=f1e989]:
+                - cell [ref=f1e990]:
+                  - button "TAK TAK TAK çal" [ref=f1e991] [cursor=pointer]:
+                    - generic [ref=f1e992]: "24"
+                - cell "TAK TAK TAK kapağı TAK TAK TAK Halil Yıldırım" [ref=f1e993]:
+                  - generic [ref=f1e994]:
+                    - img "TAK TAK TAK kapağı" [ref=f1e997]
+                    - generic [ref=f1e998]:
+                      - generic [ref=f1e999]: TAK TAK TAK
+                      - generic [ref=f1e1000]: Halil Yıldırım
+                - cell "2:26" [ref=f1e1001]
+                - cell [ref=f1e1002]:
+                  - generic [ref=f1e1003]:
+                    - button "Favorilere ekle" [ref=f1e1004] [cursor=pointer]
+                    - button "TAK TAK TAK için seçenekler" [ref=f1e1007] [cursor=pointer]
+              - row [ref=f1e1012]:
+                - cell [ref=f1e1013]:
+                  - button "TAK TAK TAK çal" [ref=f1e1014] [cursor=pointer]:
+                    - generic [ref=f1e1015]: "25"
+                - cell "TAK TAK TAK kapağı TAK TAK TAK memet" [ref=f1e1016]:
+                  - generic [ref=f1e1017]:
+                    - img "TAK TAK TAK kapağı" [ref=f1e1020]
+                    - generic [ref=f1e1021]:
+                      - generic [ref=f1e1022]: TAK TAK TAK
+                      - generic [ref=f1e1023]: memet
+                - cell "2:34" [ref=f1e1024]
+                - cell [ref=f1e1025]:
+                  - generic [ref=f1e1026]:
+                    - button "Favorilere ekle" [ref=f1e1027] [cursor=pointer]
+                    - button "TAK TAK TAK için seçenekler" [ref=f1e1030] [cursor=pointer]
+              - row [ref=f1e1035]:
+                - cell [ref=f1e1036]:
+                  - button "TAK TAK çal" [ref=f1e1037] [cursor=pointer]:
+                    - generic [ref=f1e1038]: "26"
+                - cell "TAK TAK kapağı TAK TAK HIMXN, Nulteex" [ref=f1e1039]:
+                  - generic [ref=f1e1040]:
+                    - img "TAK TAK kapağı" [ref=f1e1043]
+                    - generic [ref=f1e1044]:
+                      - generic [ref=f1e1045]: TAK TAK
+                      - generic [ref=f1e1046]: HIMXN, Nulteex
+                - cell "1:34" [ref=f1e1047]
+                - cell [ref=f1e1048]:
+                  - generic [ref=f1e1049]:
+                    - button "Favorilere ekle" [ref=f1e1050] [cursor=pointer]
+                    - button "TAK TAK için seçenekler" [ref=f1e1053] [cursor=pointer]
+              - row [ref=f1e1058]:
+                - cell [ref=f1e1059]:
+                  - button "Tak Tak Takırdama çal" [ref=f1e1060] [cursor=pointer]:
+                    - generic [ref=f1e1061]: "27"
+                - cell "Tak Tak Takırdama kapağı Tak Tak Takırdama Tuncay Tuncel" [ref=f1e1062]:
+                  - generic [ref=f1e1063]:
+                    - img "Tak Tak Takırdama kapağı" [ref=f1e1066]
+                    - generic [ref=f1e1067]:
+                      - generic [ref=f1e1068]: Tak Tak Takırdama
+                      - generic [ref=f1e1069]: Tuncay Tuncel
+                - cell "1:39" [ref=f1e1070]
+                - cell [ref=f1e1071]:
+                  - generic [ref=f1e1072]:
+                    - button "Favorilere ekle" [ref=f1e1073] [cursor=pointer]
+                    - button "Tak Tak Takırdama için seçenekler" [ref=f1e1076] [cursor=pointer]
+              - row [ref=f1e1081]:
+                - cell [ref=f1e1082]:
+                  - button "TIK TAK çal" [ref=f1e1083] [cursor=pointer]:
+                    - generic [ref=f1e1084]: "28"
+                - cell "TIK TAK kapağı TIK TAK Topic, SARRA" [ref=f1e1085]:
+                  - generic [ref=f1e1086]:
+                    - img "TIK TAK kapağı" [ref=f1e1089]
+                    - generic [ref=f1e1090]:
+                      - generic [ref=f1e1091]: TIK TAK
+                      - generic [ref=f1e1092]: Topic, SARRA
+                - cell "2:25" [ref=f1e1093]
+                - cell [ref=f1e1094]:
+                  - generic [ref=f1e1095]:
+                    - button "Favorilere ekle" [ref=f1e1096] [cursor=pointer]
+                    - button "TIK TAK için seçenekler" [ref=f1e1099] [cursor=pointer]
+              - row [ref=f1e1104]:
+                - cell [ref=f1e1105]:
+                  - button "Tik Tak çal" [ref=f1e1106] [cursor=pointer]:
+                    - generic [ref=f1e1107]: "29"
+                - cell "Tik Tak kapağı Tik Tak Hepsi" [ref=f1e1108]:
+                  - generic [ref=f1e1109]:
+                    - img "Tik Tak kapağı" [ref=f1e1112]
+                    - generic [ref=f1e1113]:
+                      - generic [ref=f1e1114]: Tik Tak
+                      - generic [ref=f1e1115]: Hepsi
+                - cell "3:22" [ref=f1e1116]
+                - cell [ref=f1e1117]:
+                  - generic [ref=f1e1118]:
+                    - button "Favorilere ekle" [ref=f1e1119] [cursor=pointer]
+                    - button "Tik Tak için seçenekler" [ref=f1e1122] [cursor=pointer]
+              - row [ref=f1e1127]:
+                - cell [ref=f1e1128]:
+                  - button "Tum Tak (From \"Raanjhanaa\") çal" [ref=f1e1129] [cursor=pointer]:
+                    - generic [ref=f1e1130]: "30"
+                - cell "Tum Tak (From \"Raanjhanaa\") kapağı Tum Tak (From \"Raanjhanaa\") A.R. Rahman, Javed Ali, KIRTI SAGATHIA, Pooja AV" [ref=f1e1131]:
+                  - generic [ref=f1e1132]:
+                    - img "Tum Tak (From \"Raanjhanaa\") kapağı" [ref=f1e1135]
+                    - generic [ref=f1e1136]:
+                      - generic [ref=f1e1137]: Tum Tak (From "Raanjhanaa")
+                      - generic [ref=f1e1138]: A.R. Rahman, Javed Ali, KIRTI SAGATHIA, Pooja AV
+                - cell "5:04" [ref=f1e1139]
+                - cell [ref=f1e1140]:
+                  - generic [ref=f1e1141]:
+                    - button "Favorilere ekle" [ref=f1e1142] [cursor=pointer]
+                    - button "Tum Tak (From \"Raanjhanaa\") için seçenekler" [ref=f1e1145] [cursor=pointer]
+              - row [ref=f1e1150]:
+                - cell [ref=f1e1151]:
+                  - button "Teh Hijau çal" [ref=f1e1152] [cursor=pointer]:
+                    - generic [ref=f1e1153]: "31"
+                - cell "Teh Hijau kapağı Teh Hijau Tulus" [ref=f1e1154]:
+                  - generic [ref=f1e1155]:
+                    - img "Teh Hijau kapağı" [ref=f1e1158]
+                    - generic [ref=f1e1159]:
+                      - generic [ref=f1e1160]: Teh Hijau
+                      - generic [ref=f1e1161]: Tulus
+                - cell "3:32" [ref=f1e1162]
+                - cell [ref=f1e1163]:
+                  - generic [ref=f1e1164]:
+                    - button "Favorilere ekle" [ref=f1e1165] [cursor=pointer]
+                    - button "Teh Hijau için seçenekler" [ref=f1e1168] [cursor=pointer]
+              - row [ref=f1e1173]:
+                - cell [ref=f1e1174]:
+                  - button "CROWN - Sped Up çal" [ref=f1e1175] [cursor=pointer]:
+                    - generic [ref=f1e1176]: "32"
+                - cell "CROWN - Sped Up kapağı CROWN - Sped Up Sofnando Erizar" [ref=f1e1177]:
+                  - generic [ref=f1e1178]:
+                    - img "CROWN - Sped Up kapağı" [ref=f1e1181]
+                    - generic [ref=f1e1182]:
+                      - generic [ref=f1e1183]: CROWN - Sped Up
+                      - generic [ref=f1e1184]: Sofnando Erizar
+                - cell "1:19" [ref=f1e1185]
+                - cell [ref=f1e1186]:
+                  - generic [ref=f1e1187]:
+                    - button "Favorilere ekle" [ref=f1e1188] [cursor=pointer]
+                    - button "CROWN - Sped Up için seçenekler" [ref=f1e1191] [cursor=pointer]
+              - row [ref=f1e1196]:
+                - cell [ref=f1e1197]:
+                  - button "Itaktak Mo çal" [ref=f1e1198] [cursor=pointer]:
+                    - generic [ref=f1e1199]: "33"
+                - cell "Itaktak Mo kapağı Itaktak Mo Joey De Leon" [ref=f1e1200]:
+                  - generic [ref=f1e1201]:
+                    - img "Itaktak Mo kapağı" [ref=f1e1204]
+                    - generic [ref=f1e1205]:
+                      - generic [ref=f1e1206]: Itaktak Mo
+                      - generic [ref=f1e1207]: Joey De Leon
+                - cell "3:16" [ref=f1e1208]
+                - cell [ref=f1e1209]:
+                  - generic [ref=f1e1210]:
+                    - button "Favorilere ekle" [ref=f1e1211] [cursor=pointer]
+                    - button "Itaktak Mo için seçenekler" [ref=f1e1214] [cursor=pointer]
+              - row [ref=f1e1219]:
+                - cell [ref=f1e1220]:
+                  - button "Kocham cię kochanie moje çal" [ref=f1e1221] [cursor=pointer]:
+                    - generic [ref=f1e1222]: "34"
+                - cell "Kocham cię kochanie moje kapağı Kocham cię kochanie moje Maanam" [ref=f1e1223]:
+                  - generic [ref=f1e1224]:
+                    - img "Kocham cię kochanie moje kapağı" [ref=f1e1227]
+                    - generic [ref=f1e1228]:
+                      - generic [ref=f1e1229]: Kocham cię kochanie moje
+                      - generic [ref=f1e1230]: Maanam
+                - cell "4:51" [ref=f1e1231]
+                - cell [ref=f1e1232]:
+                  - generic [ref=f1e1233]:
+                    - button "Favorilere ekle" [ref=f1e1234] [cursor=pointer]
+                    - button "Kocham cię kochanie moje için seçenekler" [ref=f1e1237] [cursor=pointer]
+              - row [ref=f1e1242]:
+                - cell [ref=f1e1243]:
+                  - button "Tak, Tak...To Ja - Live çal" [ref=f1e1244] [cursor=pointer]:
+                    - generic [ref=f1e1245]: "35"
+                - cell "Tak, Tak...To Ja - Live kapağı Tak, Tak...To Ja - Live Republika" [ref=f1e1246]:
+                  - generic [ref=f1e1247]:
+                    - img "Tak, Tak...To Ja - Live kapağı" [ref=f1e1250]
+                    - generic [ref=f1e1251]:
+                      - generic [ref=f1e1252]: Tak, Tak...To Ja - Live
+                      - generic [ref=f1e1253]: Republika
+                - cell "4:34" [ref=f1e1254]
+                - cell [ref=f1e1255]:
+                  - generic [ref=f1e1256]:
+                    - button "Favorilere ekle" [ref=f1e1257] [cursor=pointer]
+                    - button "Tak, Tak...To Ja - Live için seçenekler" [ref=f1e1260] [cursor=pointer]
+              - row [ref=f1e1265]:
+                - cell [ref=f1e1266]:
+                  - button "Tak...tak... to ja (Obywatel GC) çal" [ref=f1e1267] [cursor=pointer]:
+                    - generic [ref=f1e1268]: "36"
+                - cell "Tak...tak... to ja (Obywatel GC) kapağı Tak...tak... to ja (Obywatel GC) Małgorzata Kozłowska" [ref=f1e1269]:
+                  - generic [ref=f1e1270]:
+                    - img "Tak...tak... to ja (Obywatel GC) kapağı" [ref=f1e1273]
+                    - generic [ref=f1e1274]:
+                      - generic [ref=f1e1275]: Tak...tak... to ja (Obywatel GC)
+                      - generic [ref=f1e1276]: Małgorzata Kozłowska
+                - cell "4:13" [ref=f1e1277]
+                - cell [ref=f1e1278]:
+                  - generic [ref=f1e1279]:
+                    - button "Favorilere ekle" [ref=f1e1280] [cursor=pointer]
+                    - button "Tak...tak... to ja (Obywatel GC) için seçenekler" [ref=f1e1283] [cursor=pointer]
+              - row [ref=f1e1288]:
+                - cell [ref=f1e1289]:
+                  - button "„Tak to leciało!” çal" [ref=f1e1290] [cursor=pointer]:
+                    - generic [ref=f1e1291]: "37"
+                - cell "„Tak to leciało!” kapağı „Tak to leciało!” Otsochodzi, Taco Hemingway, lohleq" [ref=f1e1292]:
+                  - generic [ref=f1e1293]:
+                    - img "„Tak to leciało!” kapağı" [ref=f1e1296]
+                    - generic [ref=f1e1297]:
+                      - generic [ref=f1e1298]: „Tak to leciało!”
+                      - generic [ref=f1e1299]: Otsochodzi, Taco Hemingway, lohleq
+                - cell "2:37" [ref=f1e1300]
+                - cell [ref=f1e1301]:
+                  - generic [ref=f1e1302]:
+                    - button "Favorilere ekle" [ref=f1e1303] [cursor=pointer]
+                    - button "„Tak to leciało!” için seçenekler" [ref=f1e1306] [cursor=pointer]
+              - row [ref=f1e1311]:
+                - cell [ref=f1e1312]:
+                  - button "Kocham Cię Kochanie Moje - 2011 Remaster çal" [ref=f1e1313] [cursor=pointer]:
+                    - generic [ref=f1e1314]: "38"
+                - cell "Kocham Cię Kochanie Moje - 2011 Remaster kapağı Kocham Cię Kochanie Moje - 2011 Remaster Maanam" [ref=f1e1315]:
+                  - generic [ref=f1e1316]:
+                    - img "Kocham Cię Kochanie Moje - 2011 Remaster kapağı" [ref=f1e1319]
+                    - generic [ref=f1e1320]:
+                      - generic [ref=f1e1321]: Kocham Cię Kochanie Moje - 2011 Remaster
+                      - generic [ref=f1e1322]: Maanam
+                - cell "4:51" [ref=f1e1323]
+                - cell [ref=f1e1324]:
+                  - generic [ref=f1e1325]:
+                    - button "Favorilere ekle" [ref=f1e1326] [cursor=pointer]
+                    - button "Kocham Cię Kochanie Moje - 2011 Remaster için seçenekler" [ref=f1e1329] [cursor=pointer]
+              - row [ref=f1e1334]:
+                - cell [ref=f1e1335]:
+                  - button "NIENAWIDZĘ WARSZAWY çal" [ref=f1e1336] [cursor=pointer]:
+                    - generic [ref=f1e1337]: "39"
+                - cell "NIENAWIDZĘ WARSZAWY kapağı NIENAWIDZĘ WARSZAWY Otsochodzi, lohleq" [ref=f1e1338]:
+                  - generic [ref=f1e1339]:
+                    - img "NIENAWIDZĘ WARSZAWY kapağı" [ref=f1e1342]
+                    - generic [ref=f1e1343]:
+                      - generic [ref=f1e1344]: NIENAWIDZĘ WARSZAWY
+                      - generic [ref=f1e1345]: Otsochodzi, lohleq
+                - cell "3:06" [ref=f1e1346]
+                - cell [ref=f1e1347]:
+                  - generic [ref=f1e1348]:
+                    - button "Favorilere ekle" [ref=f1e1349] [cursor=pointer]
+                    - button "NIENAWIDZĘ WARSZAWY için seçenekler" [ref=f1e1352] [cursor=pointer]
+              - row [ref=f1e1357]:
+                - cell [ref=f1e1358]:
+                  - button "Taquicardia çal" [ref=f1e1359] [cursor=pointer]:
+                    - generic [ref=f1e1360]: "40"
+                - cell "Taquicardia kapağı Taquicardia FLETES RAKEL" [ref=f1e1361]:
+                  - generic [ref=f1e1362]:
+                    - img "Taquicardia kapağı" [ref=f1e1365]
+                    - generic [ref=f1e1366]:
+                      - generic [ref=f1e1367]: Taquicardia
+                      - generic [ref=f1e1368]: FLETES RAKEL
+                - cell "2:18" [ref=f1e1369]
+                - cell [ref=f1e1370]:
+                  - generic [ref=f1e1371]:
+                    - button "Favorilere ekle" [ref=f1e1372] [cursor=pointer]
+                    - button "Taquicardia için seçenekler" [ref=f1e1375] [cursor=pointer]
+              - row [ref=f1e1380]:
+                - cell [ref=f1e1381]:
+                  - button "TAK TAK TAK çal" [ref=f1e1382] [cursor=pointer]:
+                    - generic [ref=f1e1383]: "41"
+                - cell "TAK TAK TAK kapağı TAK TAK TAK LVBELC5" [ref=f1e1384]:
+                  - generic [ref=f1e1385]:
+                    - img "TAK TAK TAK kapağı" [ref=f1e1388]
+                    - generic [ref=f1e1389]:
+                      - generic [ref=f1e1390]: TAK TAK TAK
+                      - generic [ref=f1e1391]: LVBELC5
+                - cell "1:31" [ref=f1e1392]
+                - cell [ref=f1e1393]:
+                  - generic [ref=f1e1394]:
+                    - button "Favorilere ekle" [ref=f1e1395] [cursor=pointer]
+                    - button "TAK TAK TAK için seçenekler" [ref=f1e1398] [cursor=pointer]
+              - row [ref=f1e1403]:
+                - cell [ref=f1e1404]:
+                  - button "TAK TAK TAK çal" [ref=f1e1405] [cursor=pointer]:
+                    - generic [ref=f1e1406]: "42"
+                - cell "TAK TAK TAK kapağı TAK TAK TAK Lvbel C5, AKDO" [ref=f1e1407]:
+                  - generic [ref=f1e1408]:
+                    - img "TAK TAK TAK kapağı" [ref=f1e1411]
+                    - generic [ref=f1e1412]:
+                      - generic [ref=f1e1413]: TAK TAK TAK
+                      - generic [ref=f1e1414]: Lvbel C5, AKDO
+                - cell "1:31" [ref=f1e1415]
+                - cell [ref=f1e1416]:
+                  - generic [ref=f1e1417]:
+                    - button "Favorilere ekle" [ref=f1e1418] [cursor=pointer]
+                    - button "TAK TAK TAK için seçenekler" [ref=f1e1421] [cursor=pointer]
+              - row [ref=f1e1426]:
+                - cell [ref=f1e1427]:
+                  - button "Tak Tak Tak çal" [ref=f1e1428] [cursor=pointer]:
+                    - generic [ref=f1e1429]: "43"
+                - cell "Tak Tak Tak kapağı Tak Tak Tak Şubadap Çocuk" [ref=f1e1430]:
+                  - generic [ref=f1e1431]:
+                    - img "Tak Tak Tak kapağı" [ref=f1e1434]
+                    - generic [ref=f1e1435]:
+                      - generic [ref=f1e1436]: Tak Tak Tak
+                      - generic [ref=f1e1437]: Şubadap Çocuk
+                - cell "3:21" [ref=f1e1438]
+                - cell [ref=f1e1439]:
+                  - generic [ref=f1e1440]:
+                    - button "Favorilere ekle" [ref=f1e1441] [cursor=pointer]
+                    - button "Tak Tak Tak için seçenekler" [ref=f1e1444] [cursor=pointer]
+              - row [ref=f1e1449]:
+                - cell [ref=f1e1450]:
+                  - button "Ritim Çubuklarıyla Kapı Çaldı Tak Tak Tak! çal" [ref=f1e1451] [cursor=pointer]:
+                    - generic [ref=f1e1452]: "44"
+                - cell "Ritim Çubuklarıyla Kapı Çaldı Tak Tak Tak! kapağı Ritim Çubuklarıyla Kapı Çaldı Tak Tak Tak! Çuf Çuf Çocuk Şarkıları" [ref=f1e1453]:
+                  - generic [ref=f1e1454]:
+                    - img "Ritim Çubuklarıyla Kapı Çaldı Tak Tak Tak! kapağı" [ref=f1e1457]
+                    - generic [ref=f1e1458]:
+                      - generic [ref=f1e1459]: Ritim Çubuklarıyla Kapı Çaldı Tak Tak Tak!
+                      - generic [ref=f1e1460]: Çuf Çuf Çocuk Şarkıları
+                - cell "8:04" [ref=f1e1461]
+                - cell [ref=f1e1462]:
+                  - generic [ref=f1e1463]:
+                    - button "Favorilere ekle" [ref=f1e1464] [cursor=pointer]
+                    - button "Ritim Çubuklarıyla Kapı Çaldı Tak Tak Tak! için seçenekler" [ref=f1e1467] [cursor=pointer]
+              - row [ref=f1e1472]:
+                - cell [ref=f1e1473]:
+                  - button "TANK TANK x TAK TAK (mixed by. batuzane) çal" [ref=f1e1474] [cursor=pointer]:
+                    - generic [ref=f1e1475]: "45"
+                - cell "TANK TANK x TAK TAK (mixed by. batuzane) kapağı TANK TANK x TAK TAK (mixed by. batuzane) LVBEL C5 x BATUFLEX" [ref=f1e1476]:
+                  - generic [ref=f1e1477]:
+                    - img "TANK TANK x TAK TAK (mixed by. batuzane) kapağı" [ref=f1e1480]
+                    - generic [ref=f1e1481]:
+                      - generic [ref=f1e1482]: TANK TANK x TAK TAK (mixed by. batuzane)
+                      - generic [ref=f1e1483]: LVBEL C5 x BATUFLEX
+                - cell "2:02" [ref=f1e1484]
+                - cell [ref=f1e1485]:
+                  - generic [ref=f1e1486]:
+                    - button "Favorilere ekle" [ref=f1e1487] [cursor=pointer]
+                    - button "TANK TANK x TAK TAK (mixed by. batuzane) için seçenekler" [ref=f1e1490] [cursor=pointer]
+              - row [ref=f1e1495]:
+                - cell [ref=f1e1496]:
+                  - 'button "Tak Tak Tak! Hangi Meyve Geldi? Karpuz Adam Kapıda! #çocuklariçineğlence çal" [ref=f1e1497] [cursor=pointer]':
+                    - generic [ref=f1e1498]: "46"
+                - 'cell "Tak Tak Tak! Hangi Meyve Geldi? Karpuz Adam Kapıda! #çocuklariçineğlence kapağı Tak Tak Tak! Hangi Meyve Geldi? Karpuz Adam Kapıda! #çocuklariçineğlence AfacanTV" [ref=f1e1499]':
+                  - generic [ref=f1e1500]:
+                    - 'img "Tak Tak Tak! Hangi Meyve Geldi? Karpuz Adam Kapıda! #çocuklariçineğlence kapağı" [ref=f1e1503]'
+                    - generic [ref=f1e1504]:
+                      - generic [ref=f1e1505]: "Tak Tak Tak! Hangi Meyve Geldi? Karpuz Adam Kapıda! #çocuklariçineğlence"
+                      - generic [ref=f1e1506]: AfacanTV
+                - cell "17:50" [ref=f1e1507]
+                - cell [ref=f1e1508]:
+                  - generic [ref=f1e1509]:
+                    - button "Favorilere ekle" [ref=f1e1510] [cursor=pointer]
+                    - 'button "Tak Tak Tak! Hangi Meyve Geldi? Karpuz Adam Kapıda! #çocuklariçineğlence için seçenekler" [ref=f1e1513] [cursor=pointer]'
+              - row [ref=f1e1518]:
+                - cell [ref=f1e1519]:
+                  - button "COOOK PARDON çal" [ref=f1e1520] [cursor=pointer]:
+                    - generic [ref=f1e1521]: "47"
+                - cell "COOOK PARDON kapağı COOOK PARDON LVBEL C5, AKDO" [ref=f1e1522]:
+                  - generic [ref=f1e1523]:
+                    - img "COOOK PARDON kapağı" [ref=f1e1526]
+                    - generic [ref=f1e1527]:
+                      - generic [ref=f1e1528]: COOOK PARDON
+                      - generic [ref=f1e1529]: LVBEL C5, AKDO
+                - cell "1:33" [ref=f1e1530]
+                - cell [ref=f1e1531]:
+                  - generic [ref=f1e1532]:
+                    - button "Favorilere ekle" [ref=f1e1533] [cursor=pointer]
+                    - button "COOOK PARDON için seçenekler" [ref=f1e1536] [cursor=pointer]
+              - row [ref=f1e1541]:
+                - cell [ref=f1e1542]:
+                  - button "Kapı Çaldı TAK TAK TAK çal" [ref=f1e1543] [cursor=pointer]:
+                    - generic [ref=f1e1544]: "48"
+                - cell "Kapı Çaldı TAK TAK TAK kapağı Kapı Çaldı TAK TAK TAK Karpuz Adam" [ref=f1e1545]:
+                  - generic [ref=f1e1546]:
+                    - img "Kapı Çaldı TAK TAK TAK kapağı" [ref=f1e1549]
+                    - generic [ref=f1e1550]:
+                      - generic [ref=f1e1551]: Kapı Çaldı TAK TAK TAK
+                      - generic [ref=f1e1552]: Karpuz Adam
+                - cell "2:46" [ref=f1e1553]
+                - cell [ref=f1e1554]:
+                  - generic [ref=f1e1555]:
+                    - button "Favorilere ekle" [ref=f1e1556] [cursor=pointer]
+                    - button "Kapı Çaldı TAK TAK TAK için seçenekler" [ref=f1e1559] [cursor=pointer]
+              - row [ref=f1e1564]:
+                - cell [ref=f1e1565]:
+                  - button "LVBEL C5 - TAK TAK TAK (Alperen Ocak X Guenzo Remix) çal" [ref=f1e1566] [cursor=pointer]:
+                    - generic [ref=f1e1567]: "49"
+                - cell "LVBEL C5 - TAK TAK TAK (Alperen Ocak X Guenzo Remix) kapağı LVBEL C5 - TAK TAK TAK (Alperen Ocak X Guenzo Remix) Alperen Ocak" [ref=f1e1568]:
+                  - generic [ref=f1e1569]:
+                    - img "LVBEL C5 - TAK TAK TAK (Alperen Ocak X Guenzo Remix) kapağı" [ref=f1e1572]
+                    - generic [ref=f1e1573]:
+                      - generic [ref=f1e1574]: LVBEL C5 - TAK TAK TAK (Alperen Ocak X Guenzo Remix)
+                      - generic [ref=f1e1575]: Alperen Ocak
+                - cell "2:41" [ref=f1e1576]
+                - cell [ref=f1e1577]:
+                  - generic [ref=f1e1578]:
+                    - button "Favorilere ekle" [ref=f1e1579] [cursor=pointer]
+                    - button "LVBEL C5 - TAK TAK TAK (Alperen Ocak X Guenzo Remix) için seçenekler" [ref=f1e1582] [cursor=pointer]
+              - row [ref=f1e1587]:
+                - cell [ref=f1e1588]:
+                  - button "tak sie zaczelo i tak sie skonczy çal" [ref=f1e1589] [cursor=pointer]:
+                    - generic [ref=f1e1590]: "50"
+                - cell "tak sie zaczelo i tak sie skonczy kapağı tak sie zaczelo i tak sie skonczy yung adisz" [ref=f1e1591]:
+                  - generic [ref=f1e1592]:
+                    - img "tak sie zaczelo i tak sie skonczy kapağı" [ref=f1e1595]
+                    - generic [ref=f1e1596]:
+                      - generic [ref=f1e1597]: tak sie zaczelo i tak sie skonczy
+                      - generic [ref=f1e1598]: yung adisz
+                - cell "1:58" [ref=f1e1599]
+                - cell [ref=f1e1600]:
+                  - generic [ref=f1e1601]:
+                    - button "Favorilere ekle" [ref=f1e1602] [cursor=pointer]
+                    - button "tak sie zaczelo i tak sie skonczy için seçenekler" [ref=f1e1605] [cursor=pointer]
+  - contentinfo "Ses Oynatıcısı" [ref=f1e1622]:
+    - generic [ref=f1e1623]:
+      - img "TAK TAK TAK kapağı" [ref=f1e1626]
+      - generic [ref=f1e1627]:
+        - link "TAK TAK TAK" [ref=f1e1628] [cursor=pointer]:
+          - /url: /track/70301095968fbada22f32b94
+        - link "Lvbel C5, AKDO" [ref=f1e1629] [cursor=pointer]:
+          - /url: /artist/Lvbel%20C5%2C%20AKDO
+      - button "Favorilere ekle" [ref=f1e1630] [cursor=pointer]
+      - button "Çalma listesine ekle" [ref=f1e1633] [cursor=pointer]
+    - generic [ref=f1e1635]:
+      - generic [ref=f1e1636]:
+        - button "Karıştırmayı aç" [ref=f1e1637] [cursor=pointer]
+        - button "Önceki parça" [ref=f1e1644] [cursor=pointer]
+        - button "Duraklat" [ref=f1e1647] [cursor=pointer]
+        - button "Sonraki parça" [ref=f1e1651] [cursor=pointer]
+        - 'button "Tekrar: kapalı" [ref=f1e1654] [cursor=pointer]'
+      - slider "Parça ilerleme çubuğu" [ref=f1e1660]:
+        - generic [ref=f1e1661]: 0:00
+        - generic [ref=f1e1662] [cursor=pointer]
+        - generic [ref=f1e1664]: 1:30
+    - generic [ref=f1e1665]:
+      - button "Benzer parçalar radyosu başlat" [ref=f1e1666] [cursor=pointer]
+      - button "Sıra ve paneli göster" [ref=f1e1673] [cursor=pointer]
+      - generic [ref=f1e1676]:
+        - button "Sesi kapat" [ref=f1e1677] [cursor=pointer]
+        - slider "Ses seviyesi" [ref=f1e1683] [cursor=pointer]: "0.8"

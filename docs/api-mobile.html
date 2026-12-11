@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Wavebox Backend API — Mobil Uygulama Rehberi</title>
+  <style>
+    :root{color-scheme:light dark;--bg:#0a0d14;--panel:#111723;--panel2:#151e2c;--text:#e9eef7;--muted:#a4b1c4;--line:#273449;--accent:#72e0bd;--blue:#83b7ff;--orange:#ffca7a;--red:#ff8f98;--code:#080b11;--shadow:0 14px 38px #0005;font:15px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 70% -10%,#183448 0,transparent 40rem),var(--bg);color:var(--text)}a{color:var(--blue)}header{padding:48px max(24px,calc((100vw - 1320px)/2)) 30px;border-bottom:1px solid var(--line)}header .eyebrow{color:var(--accent);font-weight:750;letter-spacing:.12em;text-transform:uppercase;font-size:.75rem}h1{font-size:clamp(2rem,4vw,3.5rem);line-height:1.1;margin:.45rem 0 1rem;letter-spacing:-.04em}header p{max-width:850px;color:var(--muted);margin:.5rem 0}.meta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.pill{border:1px solid var(--line);border-radius:999px;padding:5px 11px;color:var(--muted);font-size:.84rem}
+    .layout{max-width:1320px;margin:auto;padding:28px 24px 80px;display:grid;grid-template-columns:250px minmax(0,1fr);gap:34px}aside{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto;border:1px solid var(--line);border-radius:15px;background:#101621dd;padding:15px;box-shadow:var(--shadow)}aside input{width:100%;margin-bottom:12px}nav{display:grid;gap:3px}nav a{padding:6px 8px;border-radius:7px;text-decoration:none;color:var(--muted);font-size:.9rem}nav a:hover{background:var(--panel2);color:var(--text)}main{min-width:0}section{scroll-margin-top:18px;margin-bottom:24px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(135deg,#111824f2,#0e141df2);padding:24px;box-shadow:var(--shadow)}h2{font-size:1.55rem;line-height:1.25;margin:0 0 14px;letter-spacing:-.025em}h3{font-size:1.08rem;margin:24px 0 9px}h4{font-size:.97rem;margin:18px 0 7px}p{margin:8px 0;color:var(--muted)}ul,ol{color:var(--muted);padding-left:1.35rem}li{margin:.25rem 0}strong{color:var(--text)}code,pre{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}code{color:#b9d8ff}pre{overflow:auto;padding:15px;border:1px solid var(--line);border-radius:10px;background:var(--code);color:#d9e5f5;font-size:.86rem;line-height:1.55;tab-size:2}pre code{color:inherit}.callout{padding:13px 15px;border-left:3px solid var(--accent);border-radius:7px;background:#14261f;color:#cce9df;margin:13px 0}.callout.info{border-color:var(--blue);background:#111f31;color:#d2e3fa}.callout.warn{border-color:var(--orange);background:#2a2114;color:#f2dfbd}.callout.error{border-color:var(--red);background:#2a171a;color:#f3d4d7}
+    table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.91rem}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:9px 10px}th{color:#dce7f5;background:#141d29}td{color:var(--muted)}td:first-child{color:var(--text)}.scroll{overflow:auto;border:1px solid var(--line);border-radius:10px}.scroll table{margin:0;min-width:600px}.method{display:inline-block;min-width:62px;text-align:center;border-radius:5px;padding:2px 6px;font-size:.74rem;font-weight:800;letter-spacing:.03em}.get{background:#17352d;color:#8cf0cf}.post{background:#1b2e48;color:#9bc6ff}.del{background:#402326;color:#ff9da3}.path{font:600 .95rem ui-monospace,monospace;color:#e9eef7;overflow-wrap:anywhere}.endpoint{padding:15px 0;border-top:1px solid var(--line)}.endpoint:first-of-type{border-top:0}.endpoint h3{margin:0 0 5px;display:flex;gap:9px;align-items:center;flex-wrap:wrap}.endpoint p{margin:6px 0}.small{font-size:.85rem}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{border:1px solid var(--line);border-radius:10px;padding:13px;background:#0d131d}.field{color:#c8d8ef}.hidden{display:none!important}button,input{font:inherit;color:var(--text);border:1px solid var(--line);background:#0d131d;border-radius:8px;padding:9px 10px}button{cursor:pointer}button:hover{border-color:var(--accent)}.copy{float:right;font-size:.78rem;padding:4px 8px}.top{position:fixed;bottom:18px;right:18px;background:#172438;border:1px solid var(--line);border-radius:999px;padding:8px 13px;text-decoration:none;color:var(--text)}footer{max-width:1320px;margin:auto;padding:0 24px 45px;color:var(--muted);font-size:.86rem}
+    @media(max-width:900px){.layout{grid-template-columns:1fr;gap:18px}aside{position:relative;top:auto;max-height:none}nav{grid-template-columns:repeat(2,minmax(0,1fr))}header{padding-top:34px}.two{grid-template-columns:1fr}}@media(max-width:520px){.layout{padding:16px 12px 50px}section{padding:17px}header{padding:30px 16px}nav{grid-template-columns:1fr 1fr}pre{font-size:.78rem}}
+  </style>
+</head>
+<body>
+<header id="top">
+  <div class="eyebrow">Wavebox · Backend API</div>
+  <h1>Mobil uygulama backend rehberi</h1>
+  <p>Bu belge, Wavebox Node.js backend’inin kaynak kodunda bulunan HTTP uçlarını, istek alanlarını, yanıt biçimlerini, oturum modelini, ses akışını ve sunucu/CDN davranışını açıklar. JSON örnekleri alan sözleşmesini gösterir; katalog ve sağlayıcı sonuçlarına göre bazı opsiyonel alanlar boş veya yanıtta bulunmayabilir.</p>
+  <div class="meta"><span class="pill">Temel URL: https://darkcreative.xyz</span><span class="pill">JSON API · HTTPS</span><span class="pill">Kimlik doğrulama: Bearer token</span><span class="pill">Kaynak rotalarla çapraz kontrol edildi</span></div>
+</header>
+<div class="layout">
+<aside>
+  <input id="filter" type="search" placeholder="Uç veya sözcük ara…" aria-label="Dokümanda ara">
+  <nav id="nav">
+    <a href="#quickstart">Hızlı başlangıç</a><a href="#transport">İstek ve header’lar</a><a href="#contracts">Erişim matrisi</a><a href="#auth">Oturum ve kullanıcı</a><a href="#catalog">Katalog ve arama</a><a href="#audio">İndirme ve ses</a><a href="#library">Kütüphane</a><a href="#playlists">Çalma listeleri</a><a href="#lyrics-radio">Sözler ve radyo</a><a href="#errors">Hatalar ve hız sınırı</a><a href="#cloudflare">Cloudflare ve mobil ağ</a><a href="#schemas">Veri biçimleri</a><a href="#examples">İstemci örnekleri</a>
+  </nav>
+</aside>
+<main id="content">
+<section id="quickstart" data-search="başlangıç base url domain api sağlık health">
+  <h2>Hızlı başlangıç</h2>
+  <p>Uygulama API’si için tek origin kullanın. IP adresine doğrudan bağlanmayın; origin firewall yalnız Cloudflare ağından gelen web trafiğini kabul eder. HTTPS alan adı Cloudflare üzerinden backend’e yönlenir.</p>
+  <pre><button class="copy" type="button">Kopyala</button><code>BASE_URL = "https://darkcreative.xyz"
+GET ${BASE_URL}/api/health
+Accept: application/json</code></pre>
+  <pre><code>{
+  "status": "ok",
+  "timestamp": "2026-11-24T12:00:00.000Z"
+}</code></pre>
+  <p>İstek yapan mobil istemci HTTP redirect takip edebilir; API çağrılarında HTTPS kullanın. `file_url` ve yerel `resolve.url` değerleri göreli olabilir: tam URL üretirken `BASE_URL` ile birleştirin. `resolve.url` mutlak bir sağlayıcı URL’siyse olduğu gibi kullanın.</p>
+  <div class="endpoint"><h3><span class="method get">GET</span><span class="path">/api/health</span></h3><p>Kimlik doğrulaması gerektirmeyen sağlık kontrolü. <code>200</code> yanıtı: <code>{"status":"ok","timestamp":"ISO-8601"}</code>. Edge/API erişimini ve uygulamanın yanıt verdiğini kontrol etmek için kullanın.</p></div>
+  <div class="endpoint"><h3><span class="method get">GET</span><span class="path">/api/dokuman</span></h3><p>Eski web uygulaması uyumluluk rotasıdır; JSON API şeması yerine frontend HTML girişini döndürür. Mobil uygulama API discovery için bu rotayı kullanmamalıdır.</p></div>
+</section>
+<section id="transport" data-search="header content-type accept authorization bearer origin cors fetch metadata json">
+  <h2>İstek kuralları ve header’lar</h2>
+  <div class="scroll"><table><thead><tr><th>Header</th><th>Ne zaman?</th><th>Değer / açıklama</th></tr></thead><tbody>
+    <tr><td><code>Accept</code></td><td>Her istekte önerilir</td><td><code>application/json</code>; stream ve indirme uçlarında ses gövdesini alacağınız için <code>*/*</code> de kullanılabilir.</td></tr>
+    <tr><td><code>Content-Type</code></td><td>JSON gövdeli POST</td><td><code>application/json; charset=utf-8</code>. Body’yi UTF-8 JSON olarak kodlayın.</td></tr>
+    <tr><td><code>Authorization</code></td><td>Oturum gerektiren uçlar; isteğe bağlı kullanıcı kişiselleştirmesi</td><td><code>Bearer &lt;token&gt;</code>. Token kayıt/giriş yanıtındaki <code>token</code> alanıdır.</td></tr>
+    <tr><td><code>Range</code></td><td><code>/api/stream/:trackId</code> ses seek ve devam ettirme</td><td>Tek byte aralığı: <code>bytes=0-</code>, <code>bytes=0-65535</code>, <code>bytes=-65536</code>.</td></tr>
+    <tr><td><code>Origin</code>, <code>Sec-Fetch-Site</code></td><td>Mobil istemci üretmesin</td><td>Bunlar tarayıcı bağlamı header’larıdır. Native istemcinin varsayılan olarak göndermemesi uygundur; uygulama sunucusu böylece tarayıcılar arası istek engeline girmez.</td></tr>
+    <tr><td><code>Cookie</code></td><td>Gönderilmez</td><td>Kimlik doğrulama cookie ile değil Bearer token ile yapılır. <code>credentials</code> veya cookie jar gerekmez.</td></tr>
+    <tr><td><code>X-Wavebox-Proxy-Key</code></td><td>Mobil istemci göndermemeli</td><td>Yalnız Wavebox backend’inin harici auth servisine yaptığı sunucudan sunucuya istekte kullanılır. Varsa secret değerini uygulamaya gömmeyin; mobil istemcinin bu header’a ihtiyacı yoktur.</td></tr>
+  </tbody></table></div>
+  <div class="callout info"><strong>Origin ve CORS farkı:</strong> Native Android/iOS HTTP istemcisi tarayıcı CORS politikasına tabi değildir. WebView içinden çağrı yapıyorsanız CORS geçerli olur ve origin’in sunucudaki <code>CORS_ORIGINS</code> listesinde olması gerekir. Varsayılan allowlist yalnız localhost geliştirme adreslerini içerir; canlı web origin’i ayrıca eklenmelidir. CORS’ta izin verilen metotlar GET, HEAD, POST ve DELETE’tir; cookie credentials etkin değildir.</div>
+  <p>JSON yanıtlarında tarih alanları ISO-8601 metnidir. API yanıtları <code>Cache-Control: no-store</code> ile sunulur; kullanıcıya özel listeleri istemcide açıkça yönetilen uygulama önbelleği haricinde CDN/proxy cache’lemeyin. Statik <code>/assets/*</code> dosyaları bu kuralın dışındadır.</p>
+</section>
+<section id="contracts" data-search="access auth matrix authentication public private headers status validation body size identifier cors">
+  <h2>Erişim matrisi ve ortak sözleşme</h2>
+  <p>Servis OpenAPI belgesi sunmuyor; aşağıdaki yol listesi uygulamadaki kayıtlı rotaları ve bunların erişim şeklini gösterir. Token gerektiren bütün işlemler kullanıcı hesabı kapsamında çalışır.</p>
+  <div class="scroll"><table><thead><tr><th>Erişim</th><th>Rotlar</th><th>Not</th></tr></thead><tbody>
+    <tr><td>Herkese açık</td><td><code>GET /api/health</code>, <code>POST /api/auth/register</code>, <code>POST /api/auth/login</code>, <code>GET /api/search</code>, <code>GET /api/trending</code>, <code>GET /api/spotify-link</code>, <code>GET /api/track/:trackId</code>, <code>POST /api/download</code>, <code>GET /api/status/:trackId</code>, <code>GET /api/resolve/:trackId</code>, <code>GET /api/stream/:trackId</code>, <code>GET /api/download-file/:trackId</code>, <code>GET /api/lyrics</code></td><td>Auth header gerekmez. Sağlayıcı/katalog erişimi ve genel hız limiti yine uygulanır.</td></tr>
+    <tr><td>İsteğe bağlı kullanıcı bağlamı</td><td><code>GET /api/search</code>, <code>GET /api/trending</code>, <code>GET /api/track/:trackId</code>, <code>POST /api/play/:trackId</code>, <code>POST /api/auth/logout</code></td><td>İlk üçünde token, <code>is_favorite</code> bilgisini kullanıcıya göre doldurur. <code>/api/play</code> token varsa geçmişe kaydeder; yoksa <code>recorded:false</code> döner. Logout token varsa oturumu siler, token yoksa da idempotent <code>logged_out:true</code> döndürür.</td></tr>
+    <tr><td>Herkese açık medya/yardımcı</td><td><code>GET /api/spotify-link</code>, <code>POST /api/download</code>, <code>GET /api/status/:trackId</code>, <code>GET /api/resolve/:trackId</code>, <code>GET /api/stream/:trackId</code>, <code>GET /api/download-file/:trackId</code>, <code>GET /api/lyrics</code></td><td>İşlem için Bearer token zorunlu değildir. Bu uçlarda gönderilen token kullanıcı yetkisini değiştirmez.</td></tr>
+    <tr><td>Zorunlu token</td><td><code>GET /api/auth/me</code>, <code>GET /api/metrics</code>, <code>GET /api/library</code>, <code>GET/POST /api/favorites</code>, <code>GET/DELETE /api/history</code>, <code>GET/POST/DELETE /api/playlists…</code>, <code>GET /api/radio/:trackId</code></td><td>Header eksik/geçersizse <code>401 AUTH_REQUIRED</code>. Kişisel favoriler, geçmiş, listeler ve radyo önerileri yalnız oturum sahibine göre çalışır.</td></tr>
+    <tr><td>HTML uyumluluk rotası</td><td><code>GET /api/dokuman</code></td><td>JSON API değildir; frontend giriş sayfasını verir.</td></tr>
+  </tbody></table></div>
+  <h3>Ortak istek doğrulamaları</h3>
+  <ul><li>JSON istek gövdesinin üst sınırı 1.000.000 byte’tır. Body’yi geçerli UTF-8 JSON olarak gönderin; bozuk JSON, gövde sınırını aşan payload veya desteklenmeyen content type 4xx üretir.</li><li>Kimlik yolu parametreleri 1–128 ASCII harf/rakam, alt çizgi veya tire olmalıdır: <code>^[A-Za-z0-9_-]{1,128}$</code>. Uymayan ID’lerde HTTP 400 ve genel <code>REQUEST_ERROR</code> kodu döner. Fastify’ın rota parametresi üst sınırı 256 karakterdir. Playlist ve track ID’lerini URL path’ine koyarken encode edin.</li><li>Uzunluğu sınırlı metin alanları Unicode NFKC normalize edilip baş/son boşlukları kırpılır; kontrol karakterleri reddedilir. Zorunlu metin boş olamaz. Alan sınırları endpoint tablolarında belirtilmiştir.</li><li>Query değerlerini standart URL encoder ile kodlayın. Birden çok parametre için elle `&` birleştirmek yerine URL builder kullanın.</li></ul>
+  <h3>Backend’in API yanıtlarına eklediği header’lar</h3>
+  <div class="scroll"><table><thead><tr><th>Header</th><th>Değer / davranış</th></tr></thead><tbody><tr><td><code>Cache-Control</code></td><td>API yanıtlarında genel olarak <code>no-store</code>; audio stream uçları dosyanın durumuna göre kendi private/no-store değerini gönderir.</td></tr><tr><td><code>X-Content-Type-Options</code></td><td><code>nosniff</code></td></tr><tr><td><code>Referrer-Policy</code></td><td><code>same-origin</code></td></tr><tr><td><code>X-Frame-Options</code></td><td><code>DENY</code></td></tr><tr><td><code>Permissions-Policy</code></td><td>Kamera, mikrofon, konum ve ödeme özellikleri kapalı.</td></tr><tr><td><code>Strict-Transport-Security</code></td><td>Production HTTPS isteklerinde <code>max-age=31536000; includeSubDomains</code>.</td></tr><tr><td><code>Retry-After</code></td><td>429 hız sınırında kalan saniye; capacity kaynaklı AUTH_BUSY/PROVIDER_BUSY 503 durumunda <code>2</code>.</td></tr></tbody></table></div>
+</section>
+<section id="auth" data-search="auth register login me logout token oturum kullanıcı bearer">
+  <h2>Kimlik doğrulama ve kullanıcı</h2>
+  <div class="endpoint"><h3><span class="method post">POST</span><span class="path">/api/auth/register</span></h3><p>Yeni kullanıcı oluşturur ve hemen oturum token’ı verir. Body: <code>email</code> zorunlu, en fazla 254 karakter, normalize edilip küçük harfe çevrilir; <code>password</code> zorunlu, 8–128 karakter; <code>display_name</code> veya <code>displayName</code> isteğe bağlı, en fazla 60 karakter. İsim boş ya da 2 karakterden kısaysa e-posta adından türetilir.</p><pre><code>{"email":"deniz@example.com","password":"en-az-8-karakter","display_name":"Deniz"}</code></pre><p><strong>201:</strong> <code>{"user":{"id":"…","email":"…","display_name":"…","created_at":"ISO-8601"},"token":"…","expires_at":"ISO-8601"}</code>. <strong>409:</strong> <code>EMAIL_IN_USE</code>. Geçersiz alan: <code>422</code> (<code>INVALID_EMAIL</code> veya <code>INVALID_PASSWORD</code>).</p></div>
+  <div class="endpoint"><h3><span class="method post">POST</span><span class="path">/api/auth/login</span></h3><p>Body: <code>email</code> ve <code>password</code> (aynı uzunluk/e-posta doğrulamaları). Başarılı yanıt kayıtla aynı kullanıcı alanlarını, token’ı ve son kullanma tarihini döndürür. Token varsayılan olarak oluşturulma zamanından 30 gün sonra sona erer. <code>401 INVALID_CREDENTIALS</code> hatalı e-posta/şifre kombinasyonunda; geçersiz format ya da 8 karakterden kısa/128’den uzun şifre için <code>422</code> döner. Token’ı güvenli platform depolamasında saklayın (iOS Keychain / Android Keystore); sunucuda token’ın SHA-256 özeti saklanır.</p></div>
+  <div class="endpoint"><h3><span class="method get">GET</span><span class="path">/api/auth/me</span></h3><p>Mevcut token sahibini döndürür. Header: <code>Authorization: Bearer &lt;token&gt;</code>. Yanıt: <code>{"user":{"id":"…","email":"…","display_name":"…","created_at":"ISO-8601"}}</code>. Token yok, süresi dolmuş veya geçersizse <code>401 AUTH_REQUIRED</code>. Oturum uzatma/refresh endpoint’i yoktur; süresi dolunca yeniden login gerekir.</p></div>
+  <div class="endpoint"><h3><span class="method post">POST</span><span class="path">/api/auth/logout</span></h3><p>Aktif oturumu siler. Bearer header gönderin. Yanıt: <code>{"logged_out":true}</code>. Mobil uygulama başarılı yanıttan sonra token’ı yerel güvenli depodan da silmelidir. Token eksik/geçersiz olsa da local-auth modunda yanıt yine <code>logged_out:true</code> olur.</p></div>
+  <div class="callout info"><strong>Dağıtım notu:</strong> Sunucuda <code>D1_AUTH_API_URL</code> ile <code>D1_AUTH_PROXY_KEY</code> birlikte tanımlıysa register/login/me/logout çağrıları backend’den harici auth servisine iletilir. Proxy anahtarı backend tarafından <code>X-Wavebox-Proxy-Key</code> header’ında taşınır; mobil uygulama bu secret’ı görmez/göndermez. Auth servisi 5xx döndürürse Wavebox <code>502 AUTH_BACKEND_UNAVAILABLE</code> üretir; proxy isteği 10 saniyede zaman aşımına uğrar.</div>
+  <div class="endpoint"><h3><span class="method get">GET</span><span class="path">/api/metrics</span></h3><p>Giriş gerektiren operasyon metrikleri. <code>routes</code> nesnesinde rota şablonu başına <code>count</code>, <code>errors</code>, <code>totalMs</code>, <code>maxMs</code>, <code>avgMs</code>; <code>search.search</code> içinde <code>hits</code>, <code>stale</code>, <code>misses</code>, <code>cacheEntries</code>; <code>search.trendingCached</code> boolean; <code>downloads</code> içinde <code>active</code>, <code>queued</code>, <code>activeStates</code> bulunur. Metrikler bellekte tutulduğundan süreç yeniden başlatılınca sıfırlanır. Son kullanıcı ekranında kullanılması gerekmez.</p></div>
+</section>
+<section id="catalog" data-search="search arama trending trend spotify link track parça katalog">
+  <h2>Katalog, arama ve parça</h2>
+  <div class="endpoint"><h3><span class="method get">GET</span><span class="path">/api/search</span></h3><p>Birden fazla kaynaktan eşleşen müzik sonuçlarını arar. Query: <code>q</code> zorunlu, 1–300 karakter; <code>limit</code> 1–50, varsayılan 20; <code>quick=1</code> hızlı önizleme yanıtı ister. Normal mod sağlayıcıları sonuç sırasına göre bekler. Aynı sorgu+limit sonuçları bellekte varsayılan 60 saniye tutulur; eşzamanlı aynı sorgular birleştirilebilir.</p><p>Yanıt: <code>{"query":"…","count":1,"results":[Track],"partial":true}</code>. <code>partial</code> yalnız hızlı önizleme henüz kısmi ise bulunur; yoksa sonuç tamamlanmıştır. Arama Spotify, YouTube ve SoundCloud sonuçlarını birleştirip tekilleştirebilir. Oturum header’ı opsiyoneldir; gönderilirse <code>is_favorite</code> kullanıcıya göre hesaplanır. Tamamlanan arama yanıtından sonra ilk iki sonuç indirme ön ısıtmasına alınabilir. Sağlayıcılar sonuç vermezse boş <code>results</code> dönebilir; upstream araması başarısız ve yedek kaynak da sonuçsuzsa <code>502 SPOTIFY_UNAVAILABLE</code> görülebilir.</p><pre><code>GET /api/search?q=Daft%20Punk&limit=10&quick=1
+Accept: application/json
+Authorization: Bearer eyJ...  (isteğe bağlı)</code></pre></div>
+  <div class="endpoint"><h3><span class="method get">GET</span><span class="path">/api/trending</span></h3><p>Öne çıkan katalog verisini verir. Query: <code>limit</code> 1–50, varsayılan 20; mevcut trend listesi en fazla 20 parçadır. Yanıt: <code>trending_tracks</code> parça dizisi, <code>featured_playlists</code> (her birinde <code>id</code>, <code>title</code>, <code>description</code>, <code>search</code>, <code>cover_url</code>), <code>source</code> (<code>live-search</code> veya yedek liste kullanıldıysa <code>curated</code>), <code>updated_at</code> ISO tarih. Trend listesi bellekte varsayılan 15 dakika tutulur. Sonuçlar katalog tablosuna kaydedilir ve ilk parçalar arka planda ön ısıtılabilir. Auth isteğe bağlıdır.</p></div>
+  <div class="endpoint"><h3><span class="method get">GET</span><span class="path">/api/spotify-link?url=…</span></h3><p>Spotify track, album veya playlist bağlantısını çözer. <code>url</code> zorunlu; HTTPS ve host tam olarak <code>open.spotify.com</code> ya da <code>www.open.spotify.com</code> olmalıdır; özel port kabul edilmez. Yanıtın <code>type</code> alanı <code>track</code>, <code>album</code>, <code>playlist</code> veya çözüm başarısızlığında hata durumunu belirtir. Track için <code>track</code>; album/playlist için <code>tracks</code> listesi bulunur. Hatalı link <code>400 INVALID_SPOTIFY_URL</code>.</p></div>
+  <div class="endpoint"><h3><span class="method get">GET</span><span class="path">/api/track/:trackId</span></h3><p>Önceden katalog tablosuna alınmış parçanın ayrıntısını döndürür. Tanınmayan kimlik <code>404 TRACK_NOT_FOUND</code>. Auth isteğe bağlı; gönderilirse kullanıcıya özel favori işareti eklenir.</p></div>
+</section>
+<section id="audio" data-search="download status resolve stream audio music range byte seek partial file mp3 r2">
+  <h2>İndirme, oynatma ve ses</h2>
+  <div class="callout warn"><strong>Önerilen akış:</strong> Önce <code>POST /api/download</code> ile arka plan indirmesini başlatın, <code>GET /api/status/:trackId</code> ile durumunu ölçülü aralıklarla izleyin; tamamlanınca <code>GET /api/stream/:trackId</code> çağırın. Daha hızlı geçici başlatma için <code>/api/resolve/:trackId</code> kullanılabilir; dönen URL’nin biçimi mode’a göre değişir.</div>
+  <p>Varsayılan sunucu ayarları aynı anda 3 dosya indirmesine ve kuyrukta en fazla 60 işe izin verir; dağıtım ayarları bunları değiştirebilir. Tek track’e ait paralel download çağrıları birleştirilir. Dosya boyutu sınırı varsayılan 100 MiB, toplam disk cache sınırı varsayılan 2 GiB’dir. R2 etkinse doğrulanmış dosya R2’ye aktarılabilir; istemci stream URL’sini kullanmaya devam eder ve doğrudan R2 anahtarını görmez.</p>
+  <div class="endpoint"><h3><span class="method post">POST</span><span class="path">/api/download</span></h3><p>Body: <code>{"id":"track-id"}</code>. Parça daha önce arama/Spotify çözümlemesinden katalogda bulunmalıdır. Hazır dosya için <code>200 {"status":"ready","message":"…","track_id":"…","file_url":"/api/stream/…"}</code>. İndirme başladıysa <code>202 {"status":"…","message":"…","track_id":"…"}</code>; zaten sürüyorsa <code>200</code>. Kuyruk doluysa tipik olarak <code>429 DOWNLOAD_QUEUE_FULL</code>; indirme başlatılamazsa <code>503</code>. Bu işlem kullanıcı hesabı istemez.</p></div>
+  <div class="endpoint"><h3><span class="method get">GET</span><span class="path">/api/status/:trackId</span></h3><p>İndirme durumunu döndürür. Katalogda olmayan ID <code>404 TRACK_NOT_FOUND</code>. Hazır yanıt: <code>{"status":"completed","progress":100,"is_downloaded":true,"file_url":"/api/stream/…"}</code>. Aktif durumun sözleşmesi: <code>status</code> değeri <code>queued</code> veya <code>downloading</code>, <code>progress</code> 0–99, <code>updated_at</code> Unix epoch milisaniye. Hata durumunda <code>status:error</code>, <code>progress:0</code>, <code>error</code> ve mevcutsa <code>code</code> bulunur. Boş durum: <code>{"status":"idle","progress":0,"is_downloaded":false}</code>. Terminal hata/tamamlandı kayıtları yaklaşık 15 dakika tutulur, sonra kayıt bulunmuyorsa idle yanıtı görülebilir.</p><p>İstemci tarafında 1–2 saniyede bir yoklama yeterlidir; aynı track için paralel yoklamaları birleştirin. Rate limit uygulanır.</p></div>
+  <div class="endpoint"><h3><span class="method post">POST</span><span class="path">/api/play/:trackId</span></h3><p>Dinleme başlangıcını kayıt altına alır. Kullanıcı token’ı varsa geçmişe yazar ve <code>{"track_id":"…","recorded":true}</code> döndürür; anonim çağrıda <code>recorded:false</code>. Katalogda olmayan ID <code>404 TRACK_NOT_FOUND</code>. Oturum isteğe bağlı.</p></div>
+  <div class="endpoint"><h3><span class="method get">GET</span><span class="path">/api/resolve/:trackId</span></h3><p>Parça çalma URL’sini seçer ve öncelikli indirmeyi başlatır. Hazır cache/R2 dosyasında <code>{"mode":"file","url":"/api/stream/:trackId","is_downloaded":true}</code>. Hazır değilse <code>{"mode":"file","url":"…","is_downloaded":false,"partial":true}</code>. Normal durumda URL backend <code>/api/stream/:trackId</code> adresidir; YouTube parçası ve Rust playback gateway yapılandırması uygunsa URL, yapılandırılmış public gateway’in <code>/stream</code> adresi olur. URL’yi aynen kullanın; relative URL ise temel domain’e göre çözün. <code>partial:true</code>, backend indirme işinin başlatıldığını ama dosyanın hazır olduğunu garanti etmez. Gateway akışı desteklenmiyorsa aynı track için status sorgulayın; bu endpoint ağır işlem sınıfındadır.</p></div>
+  <div class="endpoint"><h3><span class="method get">GET</span><span class="path">/api/stream/:trackId</span></h3><p>Auth gerektirmeyen ses akışı. Track katalogda yoksa <code>404 TRACK_NOT_FOUND</code>; katalogda var ama hazır/aktif stream yoksa <code>404 AUDIO_NOT_CACHED</code>. Tamamlanmış yerel/R2 dosyası byte-range destekler. Normal tam yanıt <code>200</code>; geçerli Range yanıtı <code>206 Partial Content</code>. Olası Content-Type: <code>audio/mpeg</code>, <code>audio/mp4</code>, <code>audio/aac</code>, <code>audio/webm</code>, <code>audio/opus</code>, <code>audio/wav</code>. Önbellekte olmayan bazı YouTube parçalarında <code>?start=1</code> yerel playback ayarı destekliyorsa indirmeyi başlatıp artan stream’i açar; bu koşul tutmazsa indirme başlamaz.</p>
+    <div class="scroll"><table><thead><tr><th>Header</th><th>Anlamı</th></tr></thead><tbody><tr><td><code>Accept-Ranges: bytes</code></td><td>Bitmiş dosyada aralık isteğini destekler.</td></tr><tr><td><code>Content-Length</code></td><td>Tam dosya veya dönen byte aralığı uzunluğu.</td></tr><tr><td><code>Content-Range: bytes 0-65535/1234567</code></td><td>206 yanıtındaki dahil uçlar ve tam dosya boyutu.</td></tr><tr><td><code>Cache-Control</code></td><td>Yerel tamamlanmış dosyada private cache; artan dosyada no-store; R2 aktarımında private/no-store.</td></tr></tbody></table></div>
+    <p>Örnek seek: <code>Range: bytes=524288-</code>. 206’da yalnız gelen aralık gövdesini yazın. Aralık geçersizse <code>416 INVALID_RANGE</code>; dosya sınırı dışındaysa <code>416 RANGE_NOT_SATISFIABLE</code> ve <code>Content-Range: bytes */&lt;size&gt;</code>. İndirme sürerken dosya boyu sabit olmadığından Range yok sayılabilir; stream bağlantısı parçanın kalan byte’larını geldikçe iletir ve <code>Content-Length</code> vermeyebilir. Bağlantı kesilince stream’i yeniden başlatın; tamamlanınca Range kullanın. Ses kaynağını dış sağlayıcıdan doğrudan alan URL’lerde de bağlantı TLS/redirect davranışını istemci kütüphanenizle destekleyin.</p></div>
+  <div class="endpoint"><h3><span class="method get">GET</span><span class="path">/api/download-file/:trackId</span></h3><p>Hazır dosyayı indirme eki olarak verir; stream endpoint’inden farkı <code>Content-Disposition: attachment</code> ve no-store yanıtıdır. R2’de veya yerel cache’te yoksa <code>404 AUDIO_NOT_CACHED</code>. Gövde ses bytes; Content-Type dosya uzantısına göre belirlenir. Mobil uygulama indirme dosyası kaydetmek istiyorsa kullanın; oynatım/seek için <code>/api/stream</code> tercih edilir.</p></div>
+</section>
+<section id="library" data-search="library kütüphane favorites favorite history favorites play geçmiş pagination limit offset">
+  <h2>Kişisel kütüphane ve dinleme geçmişi</h2>
+  <p>Bu uçların tamamı Bearer token gerektirir. Genel pagination: <code>limit</code> ve <code>offset</code>. Offset 0–1.000.000; sınır dışı değer <code>422</code>. Library/favorites limit varsayılanı ve üst sınırı sunucu konfigürasyonundaki <code>MAX_LIBRARY_LIMIT</code> değeridir (varsayılan 500). History varsayılanı 30, üst sınırı <code>MAX_HISTORY_LIMIT</code> (varsayılan 100).</p>
+  <div class="endpoint"><h3><span class="method get">GET</span><span class="path">/api/library</span></h3><p>Sunucuda indirilmiş ortak katalog parçalarını döndürür; şu an DB sorgusu kullanıcıya göre filtrelenmez. Yanıt: <code>{"count":N,"total":T,"limit":N,"offset":N,"tracks":[Track]}</code>. <code>count</code> bu sayfadaki indirilmiş sonuç, <code>total</code> sunucudaki tüm indirilmiş kayıt sayısıdır. Track içindeki <code>is_favorite</code> yine token sahibine göre hesaplanır. Yalnız bu endpoint’in login istemesi kayıtların kullanıcıya özel olduğu anlamına gelmez.</p></div>
+  <div class="endpoint"><h3><span class="method get">GET</span><span class="path">/api/favorites</span></h3><p>Favoriler. Aynı pagination alanları ve <code>favorites:[Track]</code> döner.</p></div>
+  <div class="endpoint"><h3><span class="method post">POST</span><span class="path">/api/favorites/:trackId</span></h3><p>Favori durumunu toggle eder: favori değilse ekler, favoriyse kaldırır. İkinci kez gönderildiğinde ilk durumu geri alır; bu nedenle otomatik retry’ı güvenli değildir. Yanıt: <code>{"track_id":"…","is_favorite":true}</code>. Track katalogda bulunmalı, yoksa <code>404 TRACK_NOT_FOUND</code>.</p></div>
+  <div class="endpoint"><h3><span class="method get">GET</span><span class="path">/api/history</span></h3><p>En yeni dinlemeler önce gelir. Yanıt: <code>{"count":N,"limit":N,"offset":N,"history":[Track]}</code>. History track alanlarına ek olarak <code>history_id</code> ve <code>played_at</code> taşıyabilir.</p></div>
+  <div class="endpoint"><h3><span class="method del">DELETE</span><span class="path">/api/history</span></h3><p>Yalnız oturum açmış kullanıcının geçmişini temizler. Yanıt: <code>{"cleared":true}</code>.</p></div>
+</section>
+<section id="playlists" data-search="playlist playlists çalma listesi create add remove delete track">
+  <h2>Çalma listeleri</h2>
+  <p>Tüm playlist uçları Bearer token ister. Playlist ID ve track ID URL segmentinde URL-encode edilmelidir. Playlist kayıtları yalnız sahibine görünür ve düzenlenebilir.</p>
+  <div class="endpoint"><h3><span class="method get">GET</span><span class="path">/api/playlists</span></h3><p>Yanıt: <code>{"playlists":[{"id":"uuid","user_id":"…","name":"…","description":"…","cover_url":"…","created_at":"…","updated_at":"…","track_count":0}]}</code>.</p></div>
+  <div class="endpoint"><h3><span class="method post">POST</span><span class="path">/api/playlists</span></h3><p>Body: <code>name</code> zorunlu, 1–120 karakter; <code>description</code> isteğe bağlı, en fazla 1000; <code>cover_url</code> isteğe bağlı ve yalnız HTTPS URL. Başarı <code>201</code> ve yeni playlist nesnesi, <code>tracks:[]</code> ile döner.</p><pre><code>{"name":"Yol listesi","description":"Akşam sürüşü","cover_url":"https://example.com/cover.jpg"}</code></pre></div>
+  <div class="endpoint"><h3><span class="method get">GET</span><span class="path">/api/playlists/:playlistId</span></h3><p>Playlist ayrıntısı ve sıralı <code>tracks</code> dizisi. Bulunmayan veya başka kullanıcıya ait playlist: <code>404 PLAYLIST_NOT_FOUND</code>.</p></div>
+  <div class="endpoint"><h3><span class="method del">DELETE</span><span class="path">/api/playlists/:playlistId</span></h3><p>Playlist’i ve ona bağlı sıralama kayıtlarını siler. Başarı <code>{"deleted":true}</code>; bulunmayan/başkasına ait kayıt <code>404 PLAYLIST_NOT_FOUND</code>.</p></div>
+  <div class="endpoint"><h3><span class="method post">POST</span><span class="path">/api/playlists/:playlistId/tracks/:trackId</span></h3><p>Parçayı sona ekler. Başarı güncel playlist nesnesini ve track listesini döndürür. Aynı track tekrar eklenirse DB tekilliği nedeniyle duplicate oluşturmaz. Playlist yoksa <code>404 PLAYLIST_NOT_FOUND</code>; track hiç kayıtlı değilse <code>404 TRACK_NOT_FOUND</code>.</p></div>
+  <div class="endpoint"><h3><span class="method del">DELETE</span><span class="path">/api/playlists/:playlistId/tracks/:trackId</span></h3><p>Track’i listeden çıkarır; güncel playlist ve track dizisini döndürür. Playlist yok/başkasına aitse <code>404 PLAYLIST_NOT_FOUND</code>. Mevcut olmayan track eşlemesini silmek hata üretmeden aynı playlist’i döndürebilir.</p></div>
+</section>
+<section id="lyrics-radio" data-search="lyrics lyrics söz radyo recommendations recommendation radio">
+  <h2>Şarkı sözleri ve kişisel radyo</h2>
+  <div class="endpoint"><h3><span class="method get">GET</span><span class="path">/api/lyrics?title=…&amp;artist=…&amp;duration=…</span></h3><p><code>title</code> ve <code>artist</code> zorunlu, ayrı ayrı en fazla 200 karakter; <code>duration</code> saniye cinsinden 0–86.400, varsayılan 0. Yanıt: <code>found</code>, <code>synced</code>, <code>lyrics</code>, <code>plain</code> ve bulunduğunda <code>source</code>. Kaynak değeri <code>LRCLIB</code> veya <code>LyricsOVH</code>; senkron sözlerde <code>lyrics</code> alanı zaman etiketleri içerebilir. Bulunmama yanıtı: <code>{"found":false,"synced":false,"lyrics":"","plain":"","message":"Bu parça için şarkı sözü bulunamadı."}</code>. Yalnız bulunan sonuçlar 24 saatlik belleğe alınır; dış lyrics servisi hata verirse genel hata işleyicisi devreye girer.</p></div>
+  <div class="endpoint"><h3><span class="method get">GET</span><span class="path">/api/radio/:trackId?count=12&amp;exclude=id1,id2</span></h3><p>Giriş ve katalogda bulunan seed track gerektirir. <code>count</code> 1–24, varsayılan 12. <code>exclude</code> virgülle ayrılmış en fazla 1600 karakterlik track ID’leri; seed parçası zaten dışlanır. Sonuçlar seed sanatçısı, kullanıcının yakın dinleme geçmişi ve favori sanatçıları ile ilişkilendirilir; yetersiz kalırsa benzer arama yapılır. Yanıt: <code>{"seed_id":"…","seed_artist":"…","count":N,"related_artists":["…"],"tracks":[Track]}</code>. Dış sağlayıcı kapasitesi doluysa <code>503 PROVIDER_BUSY</code>.</p></div>
+</section>
+<section id="errors" data-search="error errors hata rate limit 429 retry after 401 403 404 422 502 503">
+  <h2>Hata biçimleri, durum kodları ve hız sınırı</h2>
+  <p>Backend hatalarının genel JSON biçimi şöyledir. Bazı işlemlerde ek alanlar bulunabilir; örneğin download başlatma yanıtı <code>status</code>, <code>message</code>, <code>track_id</code> ekler.</p>
+  <pre><code>{"detail":"Çok fazla istek. Lütfen biraz sonra tekrar deneyin.","code":"RATE_LIMITED"}</code></pre>
+  <div class="scroll"><table><thead><tr><th>HTTP</th><th>Sık kod</th><th>İstemci davranışı</th></tr></thead><tbody>
+    <tr><td>400</td><td><code>INVALID_SPOTIFY_URL</code>, ID biçimi için genel <code>REQUEST_ERROR</code></td><td>İstek girdisini düzeltin; otomatik tekrar etmeyin.</td></tr><tr><td>401</td><td><code>AUTH_REQUIRED</code>, <code>INVALID_CREDENTIALS</code></td><td>Giriş gerektiren uçta oturumun geçerliliğini <code>/api/auth/me</code> ile kontrol edin; gerekiyorsa yeniden giriş isteyin.</td></tr><tr><td>403</td><td><code>CROSS_SITE_REQUEST_BLOCKED</code></td><td>JSON body ise API kaynak kontrolü reddetmiştir; WebView/CORS/Origin header’larını inceleyin. HTML/challenge ise Cloudflare Ray ID ve yolu kontrol edin.</td></tr><tr><td>404</td><td><code>NOT_FOUND</code>, <code>TRACK_NOT_FOUND</code>, <code>PLAYLIST_NOT_FOUND</code>, <code>AUDIO_NOT_CACHED</code></td><td>Kaynak yoktur veya ses henüz hazır değildir; indirme durumunu sorgulayın.</td></tr><tr><td>409</td><td><code>EMAIL_IN_USE</code></td><td>Kullanıcıya e-posta zaten kayıtlı bilgisini gösterin.</td></tr><tr><td>415</td><td><code>UNSUPPORTED_AUDIO</code></td><td>Bu dosya türü stream olarak desteklenmiyor.</td></tr><tr><td>416</td><td><code>INVALID_RANGE</code>, <code>RANGE_NOT_SATISFIABLE</code></td><td>Tek byte Range sözdizimini düzeltin veya Range olmadan yeniden alın.</td></tr><tr><td>422</td><td><code>INVALID_EMAIL</code>, <code>INVALID_PASSWORD</code> veya alan doğrulaması</td><td>Alanları belirtilen uzunluk/tür sınırına göre düzeltin.</td></tr><tr><td>429</td><td><code>RATE_LIMITED</code>, <code>DOWNLOAD_QUEUE_FULL</code></td><td>Rate-limit yanıtında <code>Retry-After</code> vardır. Kuyruk doluluğu 429’unda bu header bulunmayabilir; bekleyip aralıkla yeniden deneyin.</td></tr><tr><td>502</td><td><code>SPOTIFY_UNAVAILABLE</code>, <code>AUTH_BACKEND_UNAVAILABLE</code>, <code>AUDIO_CACHE_UNAVAILABLE</code></td><td>Sağlayıcı, auth veya ses cache servisi yanıt veremedi; artan bekleme ile sınırlı retry uygulayın.</td></tr><tr><td>503</td><td><code>PROVIDER_BUSY</code>, <code>AUTH_BUSY</code>, <code>DOWNLOAD_UNAVAILABLE</code></td><td>Yanıtta <code>Retry-After</code> varsa aynen bekleyin; kapasite/kimlik yoğunluğunda genellikle 2 saniyedir.</td></tr><tr><td>500</td><td><code>REQUEST_ERROR</code> veya sağlayıcıya özgü kod</td><td>Genel hata; <code>detail</code>/<code>code</code> alanlarını kaydedin ve tekrarları sınırlayın.</td></tr></tbody></table></div>
+  <p>Limitler uygulama sürecinde istemci IP’si başına sabit 60 saniyelik sayaç penceresiyle izlenir: auth login/register rota başına 12; ağır iş (download, resolve, stream, download-file, radio, lyrics, spotify-link) 30; upstream arama/trending 60; diğer API rotaları 180 istek/dakika. Buna ek aynı IP için tüm API uçlarında 240 istek/dakika genel tavan uygulanır. Limitler üst üste uygulanır; ilk dolan sayaç 429 üretir. Sayaçlar süreç içi bellektedir, yeniden başlatmada sıfırlanır; CDN/WAF limitleri ayrıca uygulanabilir. Sunucu 429 yanıtında <code>Retry-After</code> saniye header’ını verir; ayrı bir <code>X-RateLimit-Limit</code> header’ı göndermiyor.</p>
+  <p><code>Retry-After</code> değerini sayısal saniye okuyun ve süre dolmadan retry etmeyin. Sonrasında dağıtık jitter (ör. 0–500 ms) ekleyin. Yüksek frekanslı status poll ve paralel stream açmak yerine track başına tek iş ve tek status poller kullanın. Timeout/bağlantı hatasında aynı POST’u otomatik tekrarlamadan önce endpoint’in idempotent olup olmadığını değerlendirin; özellikle favori toggle endpoint’i tekrarda durumu tersine çevirir.</p>
+</section>
+<section id="cloudflare" data-search="cloudflare firewall ddos origin ip domain challenge cloudflare headers mobile android ios waf">
+  <h2>Cloudflare ve mobil istemci bağlantısı</h2>
+  <p>Üretim base URL’si <code>https://darkcreative.xyz</code> olmalıdır. Domain Cloudflare proxy’si üzerinden gelir; VDS origin firewall yalnız Cloudflare’ın resmi IPv4/IPv6 ağlarından 80/443 trafiğini kabul eder. Backend portu internete açılmaz. Bu nedenle DNS’te çözünen IP’yi API hedefi olarak kullanmak yerine TLS sertifikasını domain için doğrulayın ve URL’leri aynı domain’e gönderin.</p>
+  <ul><li>Native Android/iOS HTTP client kullanın; tarayıcı Fetch Metadata ve Origin header’larını uygulama elle üretmesin.</li><li>Her isteği tek HTTPS origin’e gönderin; login token’ını yalnız <code>Authorization: Bearer</code> ile taşıyın.</li><li>Cloudflare doğrulama sayfası HTML gövde olarak dönüyorsa bunu API JSON’u gibi parse etmeyin ve challenge’ı otomatik aşmaya çalışmayın. İstek URL’sini, HTTP status’u ve Cloudflare Ray ID’yi kaydedip operatöre iletin.</li><li>Üretimde Cloudflare WAF/CDN kuralı <code>/api/*</code> JSON rotalarında interaktif JavaScript/browser challenge uygulamayacak şekilde ayarlanmalıdır; bu, origin IP allowlist’ini veya DDoS/rate-limit korumasını kapatmak anlamına gelmez. Uygun kural API yolları için challenge türünü kaldırırken managed WAF ve rate-limit korumasını korumalıdır.</li><li>Gerçek cihazda test edin: <code>GET /api/health</code> yanıtı JSON ve <code>status=ok</code> olmalı. Cloudflare HTML challenge, 403 HTML veya 5xx gelirse uygulama endpoint’ini değiştirmeyin; ilgili Ray ID/time ve path ile edge kuralını düzeltin.</li></ul>
+  <div class="callout"><strong>Önemli ayrım:</strong> Uygulama sunucusunun cross-site kontrolü mobil native isteklerin normalde göndermediği tarayıcı header’larına bakar. Cloudflare challenge ise CDN katmanındadır; mobil header taklidiyle çözülmez. Belgelenen client davranışı normal domain üstünden API erişimi içindir ve firewall atlatma tekniği kullanmaz.</div>
+</section>
+<section id="schemas" data-search="schema json Track user playlist fields model response format">
+  <h2>Ortak JSON nesneleri</h2>
+  <h3>Track</h3><p>Arama, parça, favori, history, playlist ve radyo yanıtlarında ortak olan alanlar:</p>
+  <pre><code>{
+  "id": "spotify_… veya kaynak kimliği",
+  "source": "spotify | youtube | soundcloud | curated | unknown",
+  "source_id": "kaynak kimliği veya null",
+  "spotify_id": "Spotify kimliği veya null",
+  "title": "Parça adı",
+  "artist": "Sanatçı adı",
+  "album": "Albüm veya boş metin",
+  "duration": 215,
+  "duration_str": "3:35",
+  "cover_url": "https://…",
+  "preview_url": "https://… veya boş metin",
+  "release_date": "YYYY-MM-DD veya boş metin",
+  "spotify_url": "https://open.spotify.com/track/… veya boş metin",
+  "is_downloaded": false,
+  "is_favorite": false,
+  "file_url": "/api/stream/…",
+  "playback_start_url": "opsiyonel, yapılandırılmış yerel başlatma URL’si"
+}</code></pre>
+  <p><code>file_url</code> yalnız parça yerel/R2 cache’teyse eklenir; <code>playback_start_url</code> yalnız sunucuda yerel playback route ayarlanmışsa bulunur. Bu alanlar opsiyoneldir. Disk yolu ve R2 object key gibi dahili alanlar API’den çıkarılır. Bazı kaynaklara özel metadata eklenebilir; bilinmeyen alanları istemcide tolere edin.</p>
+  <h3>User</h3><pre><code>{"id":"uuid","email":"user@example.com","display_name":"Deniz"}</code></pre><p>Parola hash’i API yanıtına hiçbir zaman dahil edilmez.</p>
+  <h3>Playlist</h3><pre><code>{"id":"uuid","user_id":"uuid","name":"Yol listesi","description":"","cover_url":"","created_at":"ISO-8601","updated_at":"ISO-8601","track_count":2,"tracks":[Track]}</code></pre><p><code>tracks</code> playlist detay ve değişiklik yanıtlarında bulunur; list endpoint’inde onun yerine <code>track_count</code> yer alır.</p>
+</section>
+<section id="examples" data-search="kotlin android swift ios example code okhttp urlsession">
+  <h2>Mobil istemci örnekleri</h2>
+  <h3>Kotlin / Android — JSON istek ve Bearer token</h3>
+  <pre><code>val baseUrl = "https://darkcreative.xyz"
+val request = okhttp3.Request.Builder()
+    .url("$baseUrl/api/search?q=${java.net.URLEncoder.encode(query, "UTF-8")}&limit=20&quick=1")
+    .header("Accept", "application/json")
+    .apply { token?.let { header("Authorization", "Bearer $it") } }
+    .get()
+    .build()
+
+httpClient.newCall(request).execute().use { response -&gt;
+    val retryAfterSeconds = response.header("Retry-After")?.toLongOrNull()
+    val contentType = response.header("Content-Type").orEmpty()
+    if (!contentType.startsWith("application/json")) {
+        error("API yerine edge/HTML yanıtı geldi (HTTP ${response.code})")
+    }
+    val payload = response.body?.string().orEmpty()
+    if (!response.isSuccessful) {
+        // JSON error: { detail, code }; 429 ise Retry-After kadar bekle.
+        error("HTTP ${response.code}: $payload; retryAfter=$retryAfterSeconds")
+    }
+    // payload JSON parse edilir.
+}</code></pre>
+  <h3>Swift / iOS — Bearer auth ve byte-range ses</h3>
+  <pre><code>var request = URLRequest(url: URL(string: "https://darkcreative.xyz/api/stream/\(trackId)")!)
+request.setValue("*/*", forHTTPHeaderField: "Accept")
+request.setValue("bytes=0-65535", forHTTPHeaderField: "Range")
+if let token { request.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization") }
+
+let (data, response) = try await URLSession.shared.data(for: request)
+guard let http = response as? HTTPURLResponse else { throw URLError(.badServerResponse) }
+if http.statusCode == 206 {
+    // Content-Range ve Content-Length değerlerini kontrol et; data seçilen aralıktır.
+} else if http.statusCode == 200 {
+    // Sunucu tam içerik döndürdü; data tam dosya veya henüz büyüyen stream parçasıdır.
+} else if http.statusCode == 416 {
+    // Range’i sıfırla ve tam boyutu öğrenip yeniden iste.
+} else {
+    throw URLError(.badServerResponse)
+}</code></pre>
+  <div class="callout info">Uzun ses akışında tüm dosyayı belleğe alan <code>data(for:)</code> yerine platform streaming API’si kullanın. Seek için stream URL’sine Range başlığıyla yeni GET açın; token gerekiyorsa aynı Bearer header’ı her range isteğine ekleyin.</div>
+</section>
+</main>
+</div>
+<footer>Wavebox backend API dokümanı · Kaynakta tanımlı HTTP uçları baz alınmıştır. Dağıtım ortamı değişkenleri (Cloudflare kuralları, sağlayıcı erişimi, limit konfigürasyonu) canlıda yanıt davranışını etkileyebilir.</footer>
+<a class="top" href="#top" aria-label="Yukarı çık">↑ Yukarı</a>
+<script>
+  const filter = document.querySelector('#filter');
+  filter.addEventListener('input', () => {
+    const q = filter.value.trim().toLocaleLowerCase('tr-TR');
+    for (const section of document.querySelectorAll('main section')) {
+      section.classList.toggle('hidden', q && !(section.innerText + ' ' + (section.dataset.search || '')).toLocaleLowerCase('tr-TR').includes(q));
+    }
+  });
+  document.querySelectorAll('.copy').forEach(button => button.addEventListener('click', async () => {
+    const code = button.parentElement.querySelector('code');
+    try { await navigator.clipboard.writeText(code.innerText); button.textContent = 'Kopyalandı'; setTimeout(() => button.textContent = 'Kopyala', 1300); }
+    catch { button.textContent = 'Seçip kopyalayın'; }
+  }));
+</script>
+</body>
+</html>

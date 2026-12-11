@@ -1,0 +1,25 @@
+{
+  "capturedAt": "2026-11-16T15:38:07.677Z",
+  "runtime": {
+    "node": "v24.18.0",
+    "windows": "10.0.26200",
+    "logicalCPUs": 12,
+    "rust": "ytdlm 2.0.0",
+    "playwright": "0.1.24"
+  },
+  "video": {
+    "id": "aqz-KE-bpKQ",
+    "title": "Big Buck Bunny 60fps 4K - Official Blender Foundation Short Film"
+  },
+  "conditions": {
+    "r2": false,
+    "freshDbAndDownloadsPerTier": true,
+    "fallbackProviders": "disabled",
+    "oneRustUpstreamPerTier": true
+  },
+  "results": [],
+  "failures": [
+    "level 5: Error: Playwright timeout\n    at Timeout._onTimeout (file:///C:/Users/dark/AppData/Local/Temp/rustbench-1794843487301.mjs:20:322)\n    at listOnTimeout (node:internal/timers:605:17)\n    at process.processTimers (node:internal/timers:541:7)"
+  ],
+  "completedAt": "2026-11-16T15:39:39.905Z"
+}

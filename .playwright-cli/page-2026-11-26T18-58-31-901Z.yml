@@ -1,0 +1,34 @@
+- generic [ref=e3]:
+  - complementary "Ana Gezinme ve Kitaplık" [ref=e4]:
+    - generic [ref=e5]:
+      - link "Wavebox ana sayfasına git" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e10]:
+          - generic [ref=e11]: Wavebox
+          - generic [ref=e12]: Studio
+      - button "Kenar çubuğunu daralt" [ref=e13] [cursor=pointer]
+    - navigation "Ana Bölümler" [ref=e17]:
+      - link "Ana sayfa" [ref=e18] [cursor=pointer]:
+        - /url: /
+      - link "Ara" [ref=e23] [cursor=pointer]:
+        - /url: /search
+      - link "Kitaplık" [ref=e28] [cursor=pointer]:
+        - /url: /library
+    - generic [ref=e32]:
+      - generic [ref=e33]:
+        - generic [ref=e34]: Listeler
+        - button "Yeni çalma listesi oluştur" [ref=e35] [cursor=pointer]
+      - paragraph [ref=e38]: Henüz liste yok. + butonuna tıklayarak ilk listeni oluştur.
+  - banner "Üst Başlık Çubuğu" [ref=e39]:
+    - generic [ref=e40]:
+      - button "Geri git" [ref=e41] [cursor=pointer]
+      - button "İleri git" [ref=e44] [cursor=pointer]
+    - search [ref=e47]:
+      - textbox "Müzik kataloğunda ara" [ref=e51]:
+        - /placeholder: Müzik ara…
+    - generic [ref=e52]:
+      - button "Tema ve görünüm ayarları" [ref=e53] [cursor=pointer]
+      - button "Şu An Çalıyor panelini aç" [ref=e57] [cursor=pointer]
+      - button "Giriş yap veya kayıt ol" [ref=e60] [cursor=pointer]:
+        - strong [ref=e66]: Giriş Yap
+  - main [ref=e67]

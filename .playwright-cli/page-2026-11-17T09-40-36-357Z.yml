@@ -1,0 +1,45 @@
+- generic [ref=f1e3]:
+  - complementary "Ana Gezinme ve Kitaplık" [ref=f1e4]:
+    - generic [ref=f1e5]:
+      - link "Wavebox ana sayfasına git" [ref=f1e6] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f1e10]:
+          - generic [ref=f1e11]: Wavebox
+          - generic [ref=f1e12]: Studio
+      - button "Kenar çubuğunu daralt" [ref=f1e13] [cursor=pointer]
+    - navigation "Ana Bölümler" [ref=f1e17]:
+      - link "Ana sayfa" [ref=f1e18] [cursor=pointer]:
+        - /url: /
+      - link "Ara" [ref=f1e23] [cursor=pointer]:
+        - /url: /search
+      - link "Kitaplık" [ref=f1e28] [cursor=pointer]:
+        - /url: /library
+    - navigation "Kitaplık Kısayolları" [ref=f1e32]:
+      - link "Beğenilen Şarkılar" [ref=f1e33] [cursor=pointer]:
+        - /url: /library?tab=favorites
+      - link "Son Dinlenenler" [ref=f1e37] [cursor=pointer]:
+        - /url: /library?tab=history
+      - link "İndirilenler" [ref=f1e42] [cursor=pointer]:
+        - /url: /library?tab=library
+    - generic [ref=f1e47]:
+      - generic [ref=f1e48]:
+        - generic [ref=f1e49]: Listeler
+        - button "Yeni çalma listesi oluştur" [ref=f1e50] [cursor=pointer]
+      - paragraph [ref=f1e53]: Henüz liste yok. + butonuna tıklayarak ilk listeni oluştur.
+    - button "Tema Ayarları" [ref=f1e54] [cursor=pointer]
+  - banner "Üst Başlık Çubuğu" [ref=f1e59]:
+    - generic [ref=f1e60]:
+      - button "Menüyü daralt" [ref=f1e61] [cursor=pointer]
+      - button "Geri git" [ref=f1e63] [cursor=pointer]
+      - button "İleri git" [ref=f1e66] [cursor=pointer]
+    - search [ref=f1e69]:
+      - textbox "Müzik kataloğunda ara" [ref=f1e73]:
+        - /placeholder: Şarkı, sanatçı veya albüm ara…
+        - text: TAK TAK TAK
+      - button "Aramayı temizle" [ref=f1e74] [cursor=pointer]
+    - generic [ref=f1e78]:
+      - button "Tema ve görünüm ayarları" [ref=f1e79] [cursor=pointer]
+      - button "Şu An Çalıyor panelini aç" [ref=f1e83] [cursor=pointer]
+      - button "Giriş yap veya kayıt ol" [ref=f1e86] [cursor=pointer]:
+        - strong [ref=f1e92]: Giriş Yap
+  - main [ref=f1e93]

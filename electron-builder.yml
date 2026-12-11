@@ -1,0 +1,48 @@
+appId: com.wavebox.music
+productName: Wavebox
+directories:
+  output: release
+files:
+  - electron/main.cjs
+  - electron/security.cjs
+  - package.json
+extraResources:
+  - from: dist
+    to: dist
+    filter:
+      - '**/*'
+  - from: server
+    to: server
+    filter:
+      - package.json
+      - src/**
+  - from: server/node_modules
+    to: server/node_modules
+  - from: ytdlm-rust
+    to: ytdlm-rust
+    filter:
+      - package.json
+      - LICENSE
+      - bin/**
+      - src/**
+  - from: desktop-resources/ffmpeg
+    to: ffmpeg
+    filter:
+      - '**/*'
+asar: true
+asarUnpack:
+  - '**/*.node'
+  - '**/*.dll'
+npmRebuild: false
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  artifactName: Wavebox-${version}-Setup.${ext}
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Wavebox

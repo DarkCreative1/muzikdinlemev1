@@ -1,0 +1,41 @@
+- generic [ref=e3]:
+  - banner "Üst Başlık Çubuğu" [ref=e59]:
+    - button "Menüyü aç" [ref=e577] [cursor=pointer]
+    - search [ref=e69]:
+      - textbox "Müzik kataloğunda ara" [ref=e73]:
+        - /placeholder: Şarkı, sanatçı veya albüm ara…
+    - generic [ref=e74]:
+      - button "Tema ve görünüm ayarları" [ref=e75] [cursor=pointer]
+      - button "Şu An Çalıyor panelini aç" [ref=e79] [cursor=pointer]
+  - main [ref=e89]:
+    - generic [ref=e579]:
+      - generic [ref=e580]: Keşif & Arama
+      - heading "Ne Dinlemek İstersin?" [level=1] [ref=e584]
+      - paragraph [ref=e585]: Şarkı, sanatçı veya albüm arayın ya da doğrudan Spotify bağlantısı yapıştırın.
+      - generic [ref=e586]:
+        - textbox "Spotify URL" [ref=e592]:
+          - /placeholder: Spotify parça/albüm/playlist bağlantısı yapıştır…
+        - button "İçe Aktar" [ref=e593] [cursor=pointer]
+      - generic [ref=e594]:
+        - heading "Kategorilere Göz At" [level=2] [ref=e595]
+        - generic [ref=e596]:
+          - button "Trend" [ref=e597] [cursor=pointer]
+          - button "Pop" [ref=e598] [cursor=pointer]
+          - button "Rock" [ref=e599] [cursor=pointer]
+          - button "Hip-Hop / Rap" [ref=e600] [cursor=pointer]
+          - button "Elektronik" [ref=e601] [cursor=pointer]
+          - button "Alternatif" [ref=e602] [cursor=pointer]
+          - button "Akustik" [ref=e603] [cursor=pointer]
+          - button "R&B" [ref=e604] [cursor=pointer]
+        - status [ref=e605]:
+          - heading "Müzik Aramaya Başla" [level=3] [ref=e612]
+          - paragraph [ref=e613]: Yukarıdaki arama kutusuna bir şarkı adı, sanatçı veya albüm yazın.
+  - navigation "Mobil Ana Gezinme" [ref=e436]:
+    - link "Ana sayfa" [ref=e437] [cursor=pointer]:
+      - /url: /
+    - link "Ara" [ref=e442] [cursor=pointer]:
+      - /url: /search
+    - link "Kitaplık" [ref=e447] [cursor=pointer]:
+      - /url: /library
+    - link "Listeler" [ref=e451] [cursor=pointer]:
+      - /url: /library?tab=playlists

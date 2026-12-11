@@ -1,0 +1,355 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - complementary "Ana Gezinme ve Kitaplık" [ref=e4]:
+      - generic [ref=e5]:
+        - link "Wavebox ana sayfasına git" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e10]:
+            - generic [ref=e11]: Wavebox
+            - generic [ref=e12]: Studio
+        - button "Kenar çubuğunu daralt" [ref=e13] [cursor=pointer]
+      - navigation "Ana Bölümler" [ref=e17]:
+        - link "Ana sayfa" [ref=e18] [cursor=pointer]:
+          - /url: /
+        - link "Ara" [ref=e23] [cursor=pointer]:
+          - /url: /search
+        - link "Kitaplık" [ref=e28] [cursor=pointer]:
+          - /url: /library
+      - navigation "Kitaplık Kısayolları" [ref=e32]:
+        - link "Beğenilen Şarkılar" [ref=e33] [cursor=pointer]:
+          - /url: /library?tab=favorites
+        - link "Son Dinlenenler" [ref=e37] [cursor=pointer]:
+          - /url: /library?tab=history
+        - link "İndirilenler" [ref=e42] [cursor=pointer]:
+          - /url: /library?tab=library
+      - generic [ref=e47]:
+        - generic [ref=e48]:
+          - generic [ref=e49]: Listeler
+          - button "Yeni çalma listesi oluştur" [ref=e50] [cursor=pointer]
+        - paragraph [ref=e53]: Henüz liste yok. + butonuna tıklayarak ilk listeni oluştur.
+      - button "Tema Ayarları" [ref=e54] [cursor=pointer]
+    - banner "Üst Başlık Çubuğu" [ref=e59]:
+      - generic [ref=e60]:
+        - button "Menüyü daralt" [ref=e61] [cursor=pointer]
+        - button "Geri git" [ref=e63] [cursor=pointer]
+        - button "İleri git" [ref=e66] [cursor=pointer]
+      - search [ref=e69]:
+        - textbox "Müzik kataloğunda ara" [ref=e73]:
+          - /placeholder: Şarkı, sanatçı veya albüm ara…
+      - generic [ref=e74]:
+        - button "Tema ve görünüm ayarları" [ref=e75] [cursor=pointer]
+        - button "Şu An Çalıyor panelini aç" [ref=e79] [cursor=pointer]
+        - button "Giriş yap veya kayıt ol" [ref=e82] [cursor=pointer]:
+          - strong [ref=e88]: Giriş Yap
+    - main [ref=e89]:
+      - generic [ref=e91]:
+        - generic [ref=e113]: Müzik Akışı
+        - heading "İyi Günler" [level=1] [ref=e116]
+        - paragraph [ref=e117]: Senin için derlenen çalma listeleri, trend parçalar ve son dinlediklerin.
+        - generic [ref=e118]:
+          - link "Beğenilen Şarkılar" [ref=e120] [cursor=pointer]:
+            - /url: /library?tab=favorites
+          - link "Son Dinlenenler" [ref=e126] [cursor=pointer]:
+            - /url: /library?tab=history
+          - link "İndirilen Kitaplık" [ref=e133] [cursor=pointer]:
+            - /url: /library?tab=library
+          - generic [ref=e139] [cursor=pointer]:
+            - link "Türkiye Trendleri" [ref=e140]:
+              - /url: /search?q=trend
+            - button "Türkiye Trendleri listesini çal" [ref=e145]
+        - generic [ref=e148]:
+          - generic [ref=e150]:
+            - heading "Türkiye'de Trend" [level=2] [ref=e151]
+            - paragraph [ref=e152]: En çok dinlenen güncel parçalar
+          - generic [ref=e153]:
+            - article [ref=e154] [cursor=pointer]:
+              - link "2026 En Hit Türkçe Pop Şarkılar (Deep House Mix) 🚗 Araba Müzikleri & Yol Şarkıları (Yıldız Cover) ayrıntılarını aç" [ref=e155]:
+                - /url: /track/29aff7e5daf95ee3b601d85b
+                - img "2026 En Hit Türkçe Pop Şarkılar (Deep House Mix) 🚗 Araba Müzikleri & Yol Şarkıları kapağı" [ref=e158]
+                - generic "2026 En Hit Türkçe Pop Şarkılar (Deep House Mix) 🚗 Araba Müzikleri & Yol Şarkıları" [ref=e159]
+                - generic [ref=e160]: Yıldız Cover
+              - button "2026 En Hit Türkçe Pop Şarkılar (Deep House Mix) 🚗 Araba Müzikleri & Yol Şarkıları çal"
+            - article [ref=e161] [cursor=pointer]:
+              - link "Top 10 Türkçe Pop Cover (Blok3, Semicenk, Sefo) (2026 EN ÇOK DİNLENEN ŞARKILAR) ayrıntılarını aç" [ref=e162]:
+                - /url: /track/bb87f5cebb9eddee864484af
+                - img "Top 10 Türkçe Pop Cover (Blok3, Semicenk, Sefo) kapağı" [ref=e165]
+                - generic "Top 10 Türkçe Pop Cover (Blok3, Semicenk, Sefo)" [ref=e166]
+                - generic [ref=e167]: 2026 EN ÇOK DİNLENEN ŞARKILAR
+              - button "Top 10 Türkçe Pop Cover (Blok3, Semicenk, Sefo) çal"
+            - article [ref=e168] [cursor=pointer]:
+              - link "2026 TÜRKÇE POP & RAP MIX 🇹🇷 (Yıldız Cover) ayrıntılarını aç" [ref=e169]:
+                - /url: /track/e458dd304a6d9ad915c13f7f
+                - img "2026 TÜRKÇE POP & RAP MIX 🇹🇷 kapağı" [ref=e172]
+                - generic "2026 TÜRKÇE POP & RAP MIX 🇹🇷" [ref=e173]
+                - generic [ref=e174]: Yıldız Cover
+              - button "2026 TÜRKÇE POP & RAP MIX 🇹🇷 çal"
+            - article [ref=e175] [cursor=pointer]:
+              - link "En Çok Dinlenen Şarkılar \\ Türkçe Pop Remix Şarkılar 2025 HiTs 2025 / 2026 (Rafis Ceferzade) ayrıntılarını aç" [ref=e176]:
+                - /url: /track/ac51640ab24f8fdb07f00288
+                - img "En Çok Dinlenen Şarkılar \\ Türkçe Pop Remix Şarkılar 2025 HiTs 2025 / 2026 kapağı" [ref=e179]
+                - generic "En Çok Dinlenen Şarkılar \\ Türkçe Pop Remix Şarkılar 2025 HiTs 2025 / 2026" [ref=e180]
+                - generic [ref=e181]: Rafis Ceferzade
+              - button "En Çok Dinlenen Şarkılar \\ Türkçe Pop Remix Şarkılar 2025 HiTs 2025 / 2026 çal"
+            - article [ref=e182] [cursor=pointer]:
+              - link "Heyecan (Tefo & Seko Ft. Serdar Ortaç) ayrıntılarını aç" [ref=e183]:
+                - /url: /track/1a31a39c597e68e2c5180387
+                - img "Heyecan kapağı" [ref=e186]
+                - generic "Heyecan" [ref=e187]
+                - generic [ref=e188]: Tefo & Seko Ft. Serdar Ortaç
+              - button "Heyecan çal"
+            - article [ref=e189] [cursor=pointer]:
+              - link "İnceden İnceden (Tuğba Yurt) ayrıntılarını aç" [ref=e190]:
+                - /url: /track/6e453b6efdabba9578fb2448
+                - img "İnceden İnceden kapağı" [ref=e193]
+                - generic "İnceden İnceden" [ref=e194]
+                - generic [ref=e195]: Tuğba Yurt
+              - button "İnceden İnceden çal"
+            - article [ref=e196] [cursor=pointer]:
+              - link "Gel (Umur Doma & Hande Ünsal) ayrıntılarını aç" [ref=e197]:
+                - /url: /track/73827fd0807ab9bfe2c96b00
+                - img "Gel kapağı" [ref=e200]
+                - generic "Gel" [ref=e201]
+                - generic [ref=e202]: Umur Doma & Hande Ünsal
+              - button "Gel çal"
+            - article [ref=e203] [cursor=pointer]:
+              - link "Top Hits 11 (DJ Hornet) ayrıntılarını aç" [ref=e204]:
+                - /url: /track/e4940d5d4735c3b9e76ba3ae
+                - img "Top Hits 11 kapağı" [ref=e207]
+                - generic "Top Hits 11" [ref=e208]
+                - generic [ref=e209]: DJ Hornet
+              - button "Top Hits 11 çal"
+            - article [ref=e210] [cursor=pointer]:
+              - link "Best Songs Collection Full Album - The Best Of Bruno Mars - Greatest Hits (Bruno Mars Playlist 2026) ayrıntılarını aç" [ref=e211]:
+                - /url: /track/d02a1b32aba09b5d4f76311b
+                - img "Best Songs Collection Full Album - The Best Of Bruno Mars - Greatest Hits kapağı" [ref=e214]
+                - generic "Best Songs Collection Full Album - The Best Of Bruno Mars - Greatest Hits" [ref=e215]
+                - generic [ref=e216]: Bruno Mars Playlist 2026
+              - button "Best Songs Collection Full Album - The Best Of Bruno Mars - Greatest Hits çal"
+            - article [ref=e217] [cursor=pointer]:
+              - link "Top ADELE Songs Playlist 2026 (Global Hits) ayrıntılarını aç" [ref=e218]:
+                - /url: /track/a8167f87b5ed2afc354b16f1
+                - img "Top ADELE Songs Playlist 2026 kapağı" [ref=e221]
+                - generic "Top ADELE Songs Playlist 2026" [ref=e222]
+                - generic [ref=e223]: Global Hits
+              - button "Top ADELE Songs Playlist 2026 çal"
+            - article [ref=e224] [cursor=pointer]:
+              - link "Bruno Mars Playlist 2026 (Global Hits) ayrıntılarını aç" [ref=e225]:
+                - /url: /track/ceec360a8755d29a62392ea5
+                - img "Bruno Mars Playlist 2026 kapağı" [ref=e228]
+                - generic "Bruno Mars Playlist 2026" [ref=e229]
+                - generic [ref=e230]: Global Hits
+              - button "Bruno Mars Playlist 2026 çal"
+            - article [ref=e231] [cursor=pointer]:
+              - link "Yellowcard (drum Cover) (Believe) ayrıntılarını aç" [ref=e232]:
+                - /url: /track/66d359ab50dc33c038ba027e
+                - img "Yellowcard (drum Cover) kapağı" [ref=e235]
+                - generic "Yellowcard (drum Cover)" [ref=e236]
+                - generic [ref=e237]: Believe
+              - button "Yellowcard (drum Cover) çal"
+            - article [ref=e238] [cursor=pointer]:
+              - link "Madina Lake (Drum Cover) (Here I stand) ayrıntılarını aç" [ref=e239]:
+                - /url: /track/269ecf8f43f4e5a9bf50f944
+                - img "Madina Lake (Drum Cover) kapağı" [ref=e242]
+                - generic "Madina Lake (Drum Cover)" [ref=e243]
+                - generic [ref=e244]: Here I stand
+              - button "Madina Lake (Drum Cover) çal"
+            - article [ref=e245] [cursor=pointer]:
+              - link "Def Gab C feat. The Fly (drum cover) (terbang) ayrıntılarını aç" [ref=e246]:
+                - /url: /track/c1d5cefb97e41426de45cce2
+                - img "Def Gab C feat. The Fly (drum cover) kapağı" [ref=e249]
+                - generic "Def Gab C feat. The Fly (drum cover)" [ref=e250]
+                - generic [ref=e251]: terbang
+              - button "Def Gab C feat. The Fly (drum cover) çal"
+            - article [ref=e252] [cursor=pointer]:
+              - link "Far East Movement (Like a G6) ayrıntılarını aç" [ref=e253]:
+                - /url: /track/53548403eae6da26bc841ee3
+                - img "Far East Movement kapağı" [ref=e256]
+                - generic "Far East Movement" [ref=e257]
+                - generic [ref=e258]: Like a G6
+              - button "Far East Movement çal"
+            - article [ref=e259] [cursor=pointer]:
+              - 'link "Dave Days (Drum Cover) : IAMADZIM (What Does It Take) ayrıntılarını aç" [ref=e260]':
+                - /url: /track/1770cdc16a0eb664c7667360
+                - 'img "Dave Days (Drum Cover) : IAMADZIM kapağı" [ref=e263]'
+                - 'generic "Dave Days (Drum Cover) : IAMADZIM" [ref=e264]'
+                - generic [ref=e265]: What Does It Take
+              - 'button "Dave Days (Drum Cover) : IAMADZIM çal"'
+            - article [ref=e266] [cursor=pointer]:
+              - link "Terk (AI Music) (Türkçe Rock AI) ayrıntılarını aç" [ref=e267]:
+                - /url: /track/a4ab39319d3302141e7dd006
+                - img "Terk (AI Music) kapağı" [ref=e270]
+                - generic "Terk (AI Music)" [ref=e271]
+                - generic [ref=e272]: Türkçe Rock AI
+              - button "Terk (AI Music) çal"
+            - article [ref=e273] [cursor=pointer]:
+              - link "Gölgemde Biri Var (AI Music) (Türkçe Rock AI) ayrıntılarını aç" [ref=e274]:
+                - /url: /track/d71fd6a83c25fecd6782e24a
+                - img "Gölgemde Biri Var (AI Music) kapağı" [ref=e277]
+                - generic "Gölgemde Biri Var (AI Music)" [ref=e278]
+                - generic [ref=e279]: Türkçe Rock AI
+              - button "Gölgemde Biri Var (AI Music) çal"
+            - article [ref=e280] [cursor=pointer]:
+              - link "Deli Kızım Uyan (Disko Kralı Canlı Performans) (Şebnem Ferah) ayrıntılarını aç" [ref=e281]:
+                - /url: /track/3e2728eb1617a8bcffb20941
+                - img "Deli Kızım Uyan (Disko Kralı Canlı Performans) kapağı" [ref=e284]
+                - generic "Deli Kızım Uyan (Disko Kralı Canlı Performans)" [ref=e285]
+                - generic [ref=e286]: Şebnem Ferah
+              - button "Deli Kızım Uyan (Disko Kralı Canlı Performans) çal"
+            - article [ref=e287] [cursor=pointer]:
+              - link "Ay Tenli Kadın (Alkan Dalgakıran) ayrıntılarını aç" [ref=e288]:
+                - /url: /track/b6239d6e3473dac62a2eccde
+                - img "Ay Tenli Kadın kapağı" [ref=e291]
+                - generic "Ay Tenli Kadın" [ref=e292]
+                - generic [ref=e293]: Alkan Dalgakıran
+              - button "Ay Tenli Kadın çal"
+        - generic [ref=e294]:
+          - generic [ref=e296]:
+            - heading "Popüler Sanatçılar" [level=2] [ref=e297]
+            - paragraph [ref=e298]: Trendlerde öne çıkan isimler
+          - generic [ref=e299]:
+            - article [ref=e300] [cursor=pointer]:
+              - link "Yıldız Cover (SANATÇI) ayrıntılarını aç" [ref=e301]:
+                - /url: /artist/Y%C4%B1ld%C4%B1z%20Cover
+                - img "Yıldız Cover kapağı" [ref=e304]
+                - generic "Yıldız Cover" [ref=e305]
+                - generic [ref=e306]: SANATÇI
+              - button "Yıldız Cover çal"
+            - article [ref=e307] [cursor=pointer]:
+              - link "2026 EN ÇOK DİNLENEN ŞARKILAR (SANATÇI) ayrıntılarını aç" [ref=e308]:
+                - /url: /artist/2026%20EN%20%C3%87OK%20D%C4%B0NLENEN%20%C5%9EARKILAR
+                - img "2026 EN ÇOK DİNLENEN ŞARKILAR kapağı" [ref=e311]
+                - generic "2026 EN ÇOK DİNLENEN ŞARKILAR" [ref=e312]
+                - generic [ref=e313]: SANATÇI
+              - button "2026 EN ÇOK DİNLENEN ŞARKILAR çal"
+            - article [ref=e314] [cursor=pointer]:
+              - link "Rafis Ceferzade (SANATÇI) ayrıntılarını aç" [ref=e315]:
+                - /url: /artist/Rafis%20Ceferzade
+                - img "Rafis Ceferzade kapağı" [ref=e318]
+                - generic "Rafis Ceferzade" [ref=e319]
+                - generic [ref=e320]: SANATÇI
+              - button "Rafis Ceferzade çal"
+            - article [ref=e321] [cursor=pointer]:
+              - link "Tefo & Seko Ft. Serdar Ortaç (SANATÇI) ayrıntılarını aç" [ref=e322]:
+                - /url: /artist/Tefo%20%26%20Seko%20Ft.%20Serdar%20Orta%C3%A7
+                - img "Tefo & Seko Ft. Serdar Ortaç kapağı" [ref=e325]
+                - generic "Tefo & Seko Ft. Serdar Ortaç" [ref=e326]
+                - generic [ref=e327]: SANATÇI
+              - button "Tefo & Seko Ft. Serdar Ortaç çal"
+            - article [ref=e328] [cursor=pointer]:
+              - link "Tuğba Yurt (SANATÇI) ayrıntılarını aç" [ref=e329]:
+                - /url: /artist/Tu%C4%9Fba%20Yurt
+                - img "Tuğba Yurt kapağı" [ref=e332]
+                - generic "Tuğba Yurt" [ref=e333]
+                - generic [ref=e334]: SANATÇI
+              - button "Tuğba Yurt çal"
+            - article [ref=e335] [cursor=pointer]:
+              - link "Umur Doma & Hande Ünsal (SANATÇI) ayrıntılarını aç" [ref=e336]:
+                - /url: /artist/Umur%20Doma%20%26%20Hande%20%C3%9Cnsal
+                - img "Umur Doma & Hande Ünsal kapağı" [ref=e339]
+                - generic "Umur Doma & Hande Ünsal" [ref=e340]
+                - generic [ref=e341]: SANATÇI
+              - button "Umur Doma & Hande Ünsal çal"
+            - article [ref=e342] [cursor=pointer]:
+              - link "DJ Hornet (SANATÇI) ayrıntılarını aç" [ref=e343]:
+                - /url: /artist/DJ%20Hornet
+                - img "DJ Hornet kapağı" [ref=e346]
+                - generic "DJ Hornet" [ref=e347]
+                - generic [ref=e348]: SANATÇI
+              - button "DJ Hornet çal"
+            - article [ref=e349] [cursor=pointer]:
+              - link "Bruno Mars Playlist 2026 (SANATÇI) ayrıntılarını aç" [ref=e350]:
+                - /url: /artist/Bruno%20Mars%20Playlist%202026
+                - img "Bruno Mars Playlist 2026 kapağı" [ref=e353]
+                - generic "Bruno Mars Playlist 2026" [ref=e354]
+                - generic [ref=e355]: SANATÇI
+              - button "Bruno Mars Playlist 2026 çal"
+            - article [ref=e356] [cursor=pointer]:
+              - link "Global Hits (SANATÇI) ayrıntılarını aç" [ref=e357]:
+                - /url: /artist/Global%20Hits
+                - img "Global Hits kapağı" [ref=e360]
+                - generic "Global Hits" [ref=e361]
+                - generic [ref=e362]: SANATÇI
+              - button "Global Hits çal"
+            - article [ref=e363] [cursor=pointer]:
+              - link "Believe (SANATÇI) ayrıntılarını aç" [ref=e364]:
+                - /url: /artist/Believe
+                - img "Believe kapağı" [ref=e367]
+                - generic "Believe" [ref=e368]
+                - generic [ref=e369]: SANATÇI
+              - button "Believe çal"
+            - article [ref=e370] [cursor=pointer]:
+              - link "Here I stand (SANATÇI) ayrıntılarını aç" [ref=e371]:
+                - /url: /artist/Here%20I%20stand
+                - img "Here I stand kapağı" [ref=e374]
+                - generic "Here I stand" [ref=e375]
+                - generic [ref=e376]: SANATÇI
+              - button "Here I stand çal"
+            - article [ref=e377] [cursor=pointer]:
+              - link "terbang (SANATÇI) ayrıntılarını aç" [ref=e378]:
+                - /url: /artist/terbang
+                - img "terbang kapağı" [ref=e381]
+                - generic "terbang" [ref=e382]
+                - generic [ref=e383]: SANATÇI
+              - button "terbang çal"
+            - article [ref=e384] [cursor=pointer]:
+              - link "Like a G6 (SANATÇI) ayrıntılarını aç" [ref=e385]:
+                - /url: /artist/Like%20a%20G6
+                - img "Like a G6 kapağı" [ref=e388]
+                - generic "Like a G6" [ref=e389]
+                - generic [ref=e390]: SANATÇI
+              - button "Like a G6 çal"
+            - article [ref=e391] [cursor=pointer]:
+              - link "What Does It Take (SANATÇI) ayrıntılarını aç" [ref=e392]:
+                - /url: /artist/What%20Does%20It%20Take
+                - img "What Does It Take kapağı" [ref=e395]
+                - generic "What Does It Take" [ref=e396]
+                - generic [ref=e397]: SANATÇI
+              - button "What Does It Take çal"
+            - article [ref=e398] [cursor=pointer]:
+              - link "Türkçe Rock AI (SANATÇI) ayrıntılarını aç" [ref=e399]:
+                - /url: /artist/T%C3%BCrk%C3%A7e%20Rock%20AI
+                - img "Türkçe Rock AI kapağı" [ref=e402]
+                - generic "Türkçe Rock AI" [ref=e403]
+                - generic [ref=e404]: SANATÇI
+              - button "Türkçe Rock AI çal"
+            - article [ref=e405] [cursor=pointer]:
+              - link "Şebnem Ferah (SANATÇI) ayrıntılarını aç" [ref=e406]:
+                - /url: /artist/%C5%9Eebnem%20Ferah
+                - img "Şebnem Ferah kapağı" [ref=e409]
+                - generic "Şebnem Ferah" [ref=e410]
+                - generic [ref=e411]: SANATÇI
+              - button "Şebnem Ferah çal"
+            - article [ref=e412] [cursor=pointer]:
+              - link "Alkan Dalgakıran (SANATÇI) ayrıntılarını aç" [ref=e413]:
+                - /url: /artist/Alkan%20Dalgak%C4%B1ran
+                - img "Alkan Dalgakıran kapağı" [ref=e416]
+                - generic "Alkan Dalgakıran" [ref=e417]
+                - generic [ref=e418]: SANATÇI
+              - button "Alkan Dalgakıran çal"
+        - generic [ref=e419]:
+          - generic [ref=e421]:
+            - heading "Senin İçin Mix'ler" [level=2] [ref=e422]
+            - paragraph [ref=e423]: Ruh haline ve türlere özel seçkiler
+          - generic [ref=e424]:
+            - article [ref=e425] [cursor=pointer]:
+              - link "Türkiye Top Hits (Türkiye için öne çıkan parçalar.) ayrıntılarını aç" [ref=e426]:
+                - /url: /search?q=T%C3%BCrkiye%20Top%20Hits
+                - img "Türkiye Top Hits kapağı" [ref=e429]
+                - generic "Türkiye Top Hits" [ref=e430]
+                - generic [ref=e431]: Türkiye için öne çıkan parçalar.
+              - button "Türkiye Top Hits çal"
+            - article [ref=e432] [cursor=pointer]:
+              - link "Global Top Hits (Dünya genelinden öne çıkan parçalar.) ayrıntılarını aç" [ref=e433]:
+                - /url: /search?q=Global%20Top%20Hits
+                - img "Global Top Hits kapağı" [ref=e436]
+                - generic "Global Top Hits" [ref=e437]
+                - generic [ref=e438]: Dünya genelinden öne çıkan parçalar.
+              - button "Global Top Hits çal"
+            - article [ref=e439] [cursor=pointer]:
+              - link "Türkçe Rock & Alternatif (Türkçe rock ve alternatif seçkisi.) ayrıntılarını aç" [ref=e440]:
+                - /url: /search?q=T%C3%BCrk%C3%A7e%20Rock%20%26%20Alternatif
+                - img "Türkçe Rock & Alternatif kapağı" [ref=e443]
+                - generic "Türkçe Rock & Alternatif" [ref=e444]
+                - generic [ref=e445]: Türkçe rock ve alternatif seçkisi.
+              - button "Türkçe Rock & Alternatif çal"
+  - button "Start one fresh track" [active] [ref=e446] [cursor=pointer]
