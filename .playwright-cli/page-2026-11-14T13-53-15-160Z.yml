@@ -1,3 +1,0 @@
-- generic [ref=e1]:
-  - generic [ref=e2]: "{\"status\":\"ok\",\"timestamp\":\"2026-11-14T13:53:01.799Z\"}"
-  - button "Play one uncached track" [active] [ref=e4]
