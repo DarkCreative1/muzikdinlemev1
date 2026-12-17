@@ -46,3 +46,9 @@ Thumbs.db
 server/downloads/
 *.mp3
 *.mp4
+
+# temporary local probes and SQLite files
+.tmp-rec-probe/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
