@@ -52,3 +52,4 @@ server/downloads/
 *.sqlite
 *.sqlite-shm
 *.sqlite-wal
+.playwright-cli/
